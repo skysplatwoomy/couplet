@@ -105,6 +105,8 @@ def check_cached_scores():
 
 
 def rebuild():
+    from zipfile import ZipFile
+
     import analyze
     import verify_original
     from build_report import render
@@ -122,7 +124,11 @@ def rebuild():
             "confirmation.json",
         ):
             assert (output / name).read_bytes() == (RESULTS / name).read_bytes(), name
-        assert render(output).encode("utf-8") == (HERE / "report.html").read_bytes(), "report.html"
+        page = render(output).encode("utf-8")
+        assert page == (HERE / "report.html").read_bytes(), "report.html"
+        with ZipFile(HERE / "couplet-reader.zip") as archive:
+            assert archive.namelist() == ["report.html"]
+            assert archive.read("report.html") == page
     print("Poet replay, measurements, summaries and offline report reproduced.", flush=True)
 
 

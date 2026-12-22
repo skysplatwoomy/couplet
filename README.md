@@ -63,9 +63,9 @@ GPT 6.3 Astra ran eight controlled training experiments using Poet’s architect
 
 There was also room to improve Poet without retraining. On 20 fresh openings, using the final checkpoint, a lower temperature and a space after the prompt closed 48–54% of the gap to River on two measures of word predictability. Repeated three-word sequences rose from 3 to 18 excerpts out of 160. The original poetry grades stand.
 
-[Read the findings and methods](investigation/README.md) · [Download the interactive report](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Browse 4,800 new continuations](investigation/results/) · [Inspect the ten follow-up checkpoints](investigation/checkpoints/)
+[Read the findings and methods](investigation/README.md) · [Download the interactive report (ZIP)](https://github.com/skysplatwoomy/couplet/raw/refs/heads/main/investigation/couplet-reader.zip) · [Browse 4,800 new continuations](investigation/results/) · [Inspect the ten follow-up checkpoints](investigation/checkpoints/)
 
-Open the downloaded HTML file in a browser to compare the same opening and seed side by side, with lines found in training highlighted. It works offline.
+Unzip the download and open `report.html` in a browser to compare the same opening and seed side by side, with lines found in training highlighted. It works offline.
 
 ## Try it locally
 

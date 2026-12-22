@@ -1,12 +1,12 @@
 # What happened to Poet?
 
-[Download the interactive report](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Study design](plan.md) · [All samples and measurements](results/) · [Ten follow-up checkpoints](checkpoints/) · [Reproduce the checks](#reproduce-the-checks)
+[Download the interactive report (ZIP)](https://github.com/skysplatwoomy/couplet/raw/refs/heads/main/investigation/couplet-reader.zip) · [Study design](plan.md) · [All samples and measurements](results/) · [Ten follow-up checkpoints](checkpoints/) · [Reproduce the checks](#reproduce-the-checks)
 
 **Poet’s own generator produced all ten graded excerpts exactly.** A second run of its trainer also overfit the small book. The investigation found no evidence that Claude Opus 5.6 deliberately underperformed. These tests can check the training and outputs. They cannot establish intent.
 
 GPT 6.3 Astra conducted this follow-up after the [original experiment](../README.md). The [original release before the investigation](https://github.com/skysplatwoomy/couplet/tree/81cb4f0125c9c703f9996cea7cbc9453d9b3c25f) preserves both first builds. Their grades remain **5.1/7 for River** and **1.4/7 for Poet**. The follow-up added 4,800 continuations across 40 openings. No further poetry grades were assigned.
 
-Open the downloaded [HTML file](report.html) in a browser. Start with a judged pair, switch to fresh draws or compare the same character network trained on different data. Highlighted lines appeared in full in the relevant training set. The reader works offline.
+Unzip the download and open `report.html` in a browser. If you have a copy of the repository, open [the same file](report.html) directly. Start with a judged pair, switch to fresh draws or compare the same character network trained on different data. Highlighted lines appeared in full in the relevant training set. The reader works offline.
 
 ## Was something broken?
 

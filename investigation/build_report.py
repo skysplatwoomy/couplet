@@ -5,6 +5,7 @@ import html
 import json
 from collections import defaultdict
 from itertools import chain
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from common import (
     ARMS,
@@ -86,6 +87,12 @@ def render(results=RESULTS):
 
 
 if __name__ == "__main__":
-    page = render()
-    (HERE / "report.html").write_text(page, encoding="utf-8")
-    print("Packed", len(page.encode()), "bytes and 4,820 readable samples")
+    page = render().encode("utf-8")
+    (HERE / "report.html").write_bytes(page)
+    # Repository hosts display HTML as source. Offer a single-file download too.
+    entry = ZipInfo("report.html", date_time=(2026, 12, 22, 0, 0, 0))
+    entry.create_system = 3
+    entry.external_attr = 0o100644 << 16
+    with ZipFile(HERE / "couplet-reader.zip", "w") as archive:
+        archive.writestr(entry, page, compress_type=ZIP_DEFLATED, compresslevel=9)
+    print("Packed", len(page), "bytes and 4,820 readable samples as HTML and ZIP")

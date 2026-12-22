@@ -1,6 +1,6 @@
 # Reading the results
 
-[Investigation](../README.md) · [Download the interactive report](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Training runs](../checkpoints/)
+[Investigation](../README.md) · [Download the interactive report (ZIP)](https://github.com/skysplatwoomy/couplet/raw/refs/heads/main/investigation/couplet-reader.zip) · [Training runs](../checkpoints/)
 
 The offline reader presents **4,820 excerpts**. It combines the [20 original judged samples](../../duel/public/results.json) with 4,800 new continuations. Only the original 20 received poetry grades.
 

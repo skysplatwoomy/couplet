@@ -97,9 +97,9 @@ The study includes **4,800 new continuations** and **ten additional SafeTensors 
 
 On 20 new openings, Poet’s original final checkpoint at temperature 0.5 with a trailing space closed 48–54% of the gap to River on two measures of word predictability. Repeated three-word sequences rose from 3 to 18 excerpts out of 160. The original poetry grades are unchanged.
 
-[Download the offline reader](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Follow-up weights and logs](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/checkpoints) · [Samples and measurements](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/results) · [Study design](https://huggingface.co/splatwoomy/couplet/blob/main/investigation/plan.md)
+[Download the offline reader (ZIP)](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/couplet-reader.zip?download=true) · [Follow-up weights and logs](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/checkpoints) · [Samples and measurements](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/results) · [Study design](https://huggingface.co/splatwoomy/couplet/blob/main/investigation/plan.md)
 
-Open the downloaded HTML file in your browser to compare text at matching seeds and see which lines occurred in training. All examples and figures are embedded.
+Unzip the download and open `report.html` in your browser to compare text at matching seeds and see which lines occurred in training. All examples and figures are embedded.
 
 ## Try it locally
 
