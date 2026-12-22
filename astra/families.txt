@@ -1,0 +1,98 @@
+father brother dad
+mother sister wife daughter
+man boy baker cook king
+girl woman nurse queen
+baby child
+couple band
+men people children visitors babies
+dog horse hen
+blackbird gull sparrow moth bee fish
+birds cows horses bees flies
+ankle elbow arm leg knee wrist heel foot hand thumb
+chin ear mouth eye face neck head belly heart tooth back waist skin
+arms backs ears faces feet hands heads heels legs lips ribs shoulders soles teeth
+coat dress glove hat shirt shoe sock suit sleeve belt cap blanket
+boots coats shirts shoes sleeves trousers
+bell wheel handle lock key bolt button lid nail ring pin
+spanner hammer knife pencil rod comb brush broom spoon fork
+bag box bin basket pail cup jug pot jar kettle sack drum tin basin bowl pan nest
+chair stool bench table bed piano clock oven stove sink
+ball cart cake biscuit leaf stone stick apple pear berry orange flower loaf penny coin match sheet mat pillow watch fiddle bicycle map
+book card envelope letter message newspaper page paper photograph list sentence word name note
+bells boards buttons chairs coins drums forks hinges keys ladders mirrors pails pans pins pipes ropes seats sheets shells stairs
+apples eggs onions pears pies pips roses stems stones trees
+fares folds letters pages pieces pockets spots strips things words
+river sea pond pool tide water ice
+air rain wind snow weather smoke steam
+garden field marsh hill land ground grass forest country earth sand
+street lane road line bridge
+town world heaven sky home harbour
+sun moon star light fire shade
+mill hospital house hotel bakery kitchen shop hall hallway shed room ward
+gate wall door floor roof window rail fence gatepost tree hedge platform stage yard counter
+boat ship train
+doors houses rooms shops windows towns rivers cars
+april july june
+sunday monday friday thursday
+morning afternoon night day
+midnight noon
+summer spring winter
+breakfast lunch supper
+hour minute week month
+mornings nights hours minutes weeks years
+first last next second fourth
+two three four five six seven eight ten eleven
+hundred thousand dozen
+part end side top bottom middle corner rim
+mark level price cost size weight shape length
+piece pair strip load fold hole loop
+cheese bread flour dough milk soup tea fruit coal wood wool chalk mud ink tar tobacco
+iron glass gold silver brass
+music noise sound voice
+blue red white black brown yellow green pink
+good bad fine bright grand clean easy old new
+little small big large narrow thin long high heavy
+cold cool hot warm wet dry soft
+empty broken open dead loose hollow
+bigger smaller shorter longer lower
+late early
+slowly gently badly
+always already still nearly
+so very too
+yesterday today tonight
+once twice
+here there
+above below beneath under underneath
+beside behind beyond against
+across through along around
+inside outside
+into from
+at in on
+up down off away out
+between among
+before after
+when while
+he she
+we they
+him her them us me
+his my our their your
+mine yours theirs
+somebody everybody anyone
+something nothing
+a an
+each every
+both all
+can could will would should might must
+have had
+is was
+are were
+come go get walk stand sit lie lean stay move swim fall sleep roll fly slide wait turn live grow
+comes goes gets runs walks stands sits lies leans falls waits turns travels lands opens
+coming going getting running standing lying looking flying rolling singing kneeling hanging
+came went stood slept leaned climbed travelled
+give take bring send leave keep put carry draw find hold lift pull push lay cut shake catch make buy sell lose pass pay fix read play write
+see hear know tell say ask want love feel like need remember forget wish look
+takes puts keeps holds draws lays cuts pulls gives eats shakes rings catches lets calls bends sweeps knows says looks makes
+keeping holding taking learning
+made took bought brought knew saw heard said thought sent held left met called got drew wrote lost
+taken eaten gone done been grown

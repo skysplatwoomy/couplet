@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Weight of a River · A book and a small language model</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#15373b;--muted-ink:#516867;--quiet:#677c78;--rule:#b6c5bc;
+  --accent-ink:#b24323;--tint:#e7eee6;--action:#174947;--paper:#fbf9f2;
+  --serif:Georgia,"Liberation Serif","Times New Roman",serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.5 var(--sans)}
+main{max-width:1070px;margin:auto}
+@media not print{body:not(.inline){background:var(--paper)}body:not(.inline) main{padding:clamp(16px,4vw,48px) clamp(18px,4vw,54px) 25px}}
+@media(prefers-color-scheme:dark){
+  :root{color-scheme:dark;--paper:#102427;--ink:#f3efdf;--muted-ink:#becdc7;--quiet:#b2c7bd;
+    --rule:#42605d;--tint:#1c3839;--action:#bce5d7;--accent-ink:#ffa479}
+}
+h1,h2,p{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 23px}
+h1{font:normal clamp(33px,5.25vw,59px)/1.07 var(--serif);letter-spacing:-.043em;text-wrap:balance}
+header p{text-wrap:balance;margin-top:11px;color:var(--muted-ink);font-size:clamp(13px,1.65vw,15px)}
+.harbour{width:26%;min-width:146px;max-width:255px;height:auto;flex:none;color:var(--ink)}
+.scarlet{color:var(--accent-ink)}
+button,select,input{font:inherit;color:inherit}
+button,select,summary{cursor:pointer;touch-action:manipulation}
+button,select{background:transparent;border:0}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:8px 0;min-height:39px;font-size:14px;font-weight:550;line-height:1.2}
+button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+button:hover,summary:hover,.choice:hover{color:var(--accent-ink)}
+button:disabled{opacity:.5;cursor:progress}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent-ink);outline-offset:4px}
+.choice{position:relative;display:inline-flex;max-width:100%;align-items:center;gap:9px}
+.choice:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 4px 4px 1px;flex-shrink:0}
+.choice select{position:absolute;appearance:none;inset:0;width:100%;height:100%;opacity:0}
+.choice:focus-within{outline:2px solid var(--accent-ink);outline-offset:3px}
+option,optgroup{background:var(--paper);color:var(--ink);font:15px var(--sans)}
+.bar{border-top:1.5px solid var(--ink);border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;min-height:58px;gap:8px}
+.section{font:normal 20px/1.3 var(--serif);padding:10px 0}
+#roman{margin-right:5px;color:var(--accent-ink);font-style:italic}
+.bar .arrows{display:flex;align-items:center;gap:4px}
+.arrows button{width:38px;min-height:38px;border-radius:50%}
+.arrows button:hover{background:var(--tint)}
+.columns{display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(20px,4vw,54px);align-items:start;margin:28px 0}
+article{min-width:0}
+.book{padding:5px 0 0}
+.label,.folio,.small{font:500 11.5px/1.45 var(--mono);letter-spacing:.11em;text-transform:uppercase}
+.label{color:var(--accent-ink)}
+.folio,.small{color:var(--muted-ink);letter-spacing:.055em;font-variant-numeric:tabular-nums}
+.running,.actions,.bookfoot{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+h2{font:normal clamp(23px,3vw,31px)/1.13 var(--serif);letter-spacing:-.025em}
+.headline{margin:18px 0 23px}.headline .choice{vertical-align:top}
+.verse{white-space:pre-wrap;overflow-wrap:break-word;font:normal clamp(17px,2.1vw,20px)/1.42 var(--serif);letter-spacing:-.009em}
+.bookfoot{margin-top:24px;padding-top:6px;border-top:1px solid var(--rule)}
+.machine{background:var(--tint);padding:clamp(20px,3.2vw,34px);border-radius:8px}
+.mode{font:500 13px/1.4 var(--sans);padding:6px 0}
+.machine .running{margin-top:-6px}
+.waves{display:block;width:52px;color:var(--accent-ink);height:13px;margin:27px 0 18px}
+#sample{font-size:clamp(19px,2.55vw,24px);line-height:1.4;min-height:6.4em}
+.actions{margin-top:29px;gap:12px}
+.primary{border-radius:5px;background:var(--action);color:var(--paper);padding:12px 17px}
+.primary:hover{opacity:.88;color:var(--paper)}
+.copy{padding:8px 3px}
+.seeds{border-top:1px solid var(--rule);padding-top:12px;margin-top:18px}
+summary{font-size:13px;color:var(--muted-ink);font-weight:500;line-height:1.6}
+.seeds summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+.seeds summary::-webkit-details-marker{display:none}
+.seeds summary:after{content:"+";font:18px/1 var(--mono)}
+.seeds[open] summary:after{content:"−"}
+#form{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;margin:15px 0 5px}
+#form label{flex:1 1 115px;font-size:13px}
+#form input{display:block;margin-top:5px;width:100%;height:36px;border-radius:4px;accent-color:var(--action)}
+#seed{background:var(--paper);border:1px solid var(--rule);padding:0 8px;font:14px var(--mono)}
+#apply{border:1px solid currentColor;border-radius:4px;padding:6px 12px;min-height:36px}
+#status{font-size:13px;color:var(--accent-ink);margin-top:7px}
+#status:empty{display:none}
+.foot{border-top:1px solid var(--rule);padding:13px 0 9px;color:var(--muted-ink)}
+.foot p{max-width:76ch;font-size:14px;margin:12px 0}
+.screen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:720px){
+  .columns{grid-template-columns:1fr;gap:23px;margin:19px 0}
+  .book{display:grid;grid-template-columns:1fr;min-width:0}
+  header{padding:4px 0 18px}
+  .verse{font-size:clamp(16.5px,4.4vw,20px)}
+  .machine{padding:23px}
+  .headline{margin:12px 0 15px}
+  .bookfoot{margin-top:17px}
+  h2{font-size:26px}
+  #sample{min-height:0;font-size:21px}
+}
+@media(max-width:535px){
+  h1{font-size:clamp(32px,8.5vw,41px);max-width:8.7em}
+  header{gap:4px;display:grid;grid-template-columns:1fr 30%;position:relative;padding-bottom:17px}
+  header>div{display:contents}
+  header p{grid-row:2;grid-column:1/-1;margin-top:5px;font-size:12.5px}
+  .harbour{width:100%;min-width:0}
+  .machine .mode{min-height:36px}
+  h2 .choice{min-height:36px}
+  .section{font-size:18px;gap:5px}
+  .bar{min-height:51px}
+  .arrows button{width:32px}
+  .machine{padding:21px 19px}
+  .actions{gap:8px;margin-top:24px}
+  button{font-size:13px}
+  .primary{padding:12px 14px}
+}
+@media(max-width:355px){.bar .arrows{display:none}.folio,.label{font-size:10px}}
+@media print{select,button,.seeds,.foot,.arrows{display:none}.choice:after{display:none}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<script>if(window.self!==window.top)document.body.classList.add("inline");</script>
+<main>
+<header>
+  <div>
+    <h1>The Weight of a River</h1>
+    <p>128 original poems <span aria-hidden="true">·</span> 600,000 trainable parameters</p>
+  </div>
+  <svg class="harbour" viewBox="0 0 250 110" fill="none" aria-hidden="true">
+    <g fill="currentColor">
+      <path class="scarlet" d="M125 71a42 42 0 0 1 84 0Z"/>
+      <path d="M4 75h239v1.6H4zM10 71l18-7 11 2 19-9 12 4 15 10zm184 0 17-11 13-1 18 12z"/>
+      <path d="M56 59h97l-13 12H69zm18-15h59v15H74zM70 41h64v2H70zM89 31h9v10h-9zM114 25h2v18h-2zm1 0 14 4-14 3z"/>
+      <path d="M55 60V49h2v11zm94-7v7h-2v-7z"/>
+    </g>
+    <g fill="var(--paper)">
+      <path d="M79 48h9v7h-9zm14 0h9v7h-9zm14 0h9v7h-9zm14 0h8v7h-8z"/>
+    </g>
+    <g stroke="currentColor" stroke-linecap="round" stroke-width="1.7">
+      <path d="M37 24q7-3 13 3 4-7 13-6m-2-9q6-2 10 2 3-5 9-5M55 50l20 7m57-3 16-2M7 82h27m6 0h68m-84 6h44m9 0h41m-72 7h34m16 0h12m-48 5h35m118-17h27m-55 6h39m-20 6h9"/>
+      <path class="scarlet" d="M119 82h81m-73 6h44m-27 6h47m-59 5h34m-11 6h23"/>
+    </g>
+  </svg>
+</header>
+<nav class="bar" aria-label="Book section">
+  <label class="choice section"><span id="roman"></span><span id="partTitle"></span>
+    <select id="part" aria-label="Select a section for both poems"></select>
+  </label>
+  <div class="arrows">
+    <button id="prevPart" title="Previous section" aria-label="Previous section"><svg viewBox="0 0 20 20"><path d="M9 4l-6 6 6 6M4 10h13"/></svg></button>
+    <button id="nextPart" title="Next section" aria-label="Next section"><svg viewBox="0 0 20 20"><path d="M11 4l6 6-6 6M3 10h13"/></svg></button>
+  </div>
+</nav>
+<div class="columns">
+  <article class="book" aria-label="Original poem">
+    <div class="running"><span class="label">From the book</span><span class="folio" id="folio"></span></div>
+    <h2 class="headline"><label class="choice"><span id="title"></span>
+      <select id="index" aria-label="Choose a poem from the contents"></select>
+    </label></h2>
+    <div id="body" class="verse" aria-live="polite"></div>
+    <div class="bookfoot">
+      <button id="prev"><svg viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></svg>Previous poem</button>
+      <button id="next">Next poem<svg viewBox="0 0 20 20"><path d="M8 5l5 5-5 5"/></svg></button>
+    </div>
+  </article>
+  <article class="machine" aria-label="Generated poem">
+    <div class="running">
+      <span class="label">From the model</span>
+      <label class="choice mode"><span id="formLabel">Short verse</span>
+        <select id="style" aria-label="Verse form"><option value="short">Short verse</option><option value="free">Free verse</option></select>
+      </label>
+    </div>
+    <svg class="waves" viewBox="0 0 54 13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M0 4q4-5 9 0t9 0 9 0 9 0 9 0 9 0M0 10q4-5 9 0t9 0 9 0 9 0 9 0 9 0"/></svg>
+    <div class="verse" id="sample" aria-live="polite">Writing…</div>
+    <div class="actions">
+      <button id="again" class="primary"><svg viewBox="0 0 20 20"><path d="M3 8a7 7 0 0 1 12-3l2 2m0-5v5h-5m5 5a7 7 0 0 1-12 3l-2-2m0 5v-5h5"/></svg>Write another</button>
+      <button id="copy" class="copy"><svg viewBox="0 0 20 20"><rect x="7" y="6" width="10" height="12" rx="1"/><path d="M13 3V2H3v12h1"/></svg><span id="copyLabel">Copy</span></button>
+    </div>
+    <details class="seeds">
+      <summary><span class="small" id="settings">Sampling settings</span></summary>
+      <form id="form">
+        <label>Seed<input id="seed" type="number" min="0" max="4294967295" required></label>
+        <label>Temperature <output id="tempOut">0.88</output><input type="range" min="0.5" max="1.3" step="0.01" value="0.88" id="temp"></label>
+        <button id="apply" type="submit">Generate</button>
+      </form>
+    </details>
+    <p id="status" role="status"></p>
+  </article>
+</div>
+<details class="foot">
+  <summary>About the poems and the model</summary>
+  <p>The ferry connects two towns with the same name. The book follows its passengers through a summer, a flood and a winter, from the first crossing to the last boat.</p>
+  <p>This two-layer Transformer learned from 112 of the original poems and 18,928 variations on 64 short forms written for a companion work, <em>Tide Tables</em>. Eight book poems were set aside for validation and eight for testing.</p>
+  <p>The generator predicts one word, punctuation mark or line break at a time. It uses the section and form you choose. Changing pages within one section leaves the generated poem in place. The first short poem in each section uses a selected seed. <em>Write another</em> draws a fresh seed. A higher temperature lets less likely words through.</p>
+  <p>Expect repeated lines from the short forms and occasional broken grammar, especially in free verse. The full model and book are inside this file. Generation works offline.</p>
+</details>
+<noscript>Enable JavaScript to read the collection and generate poems offline.</noscript>
+</main>
+<script>
+/* ENGINE */
+</script>
+<script id="data" type="application/json">/* DATA */</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent);
+const engine=riverEngine(data);
+const roman=["I","II","III","IV","V","VI","VII","VIII"];
+let page=-1, part=0, version=0;
+
+function showBook(i) {
+  page=(i+data.poems.length)%data.poems.length;
+  const p=data.poems[page];
+  $("title").textContent=p.title;
+  $("index").value=String(page);
+  $("folio").textContent=String(p.number).padStart(3,"0")+" / "+data.poems.length;
+  $("body").textContent=p.body;
+  if(part!==p.part) {
+    part=p.part;
+    $("part").value=String(part);
+    $("partTitle").textContent=data.sections[part-1];
+    $("roman").textContent=roman[part-1];
+    generate(data.seeds[part-1]);
+  }
+}
+function goPart(n) {
+  const target=(n-1+8)%8+1;
+  showBook(data.poems.findIndex(p=>p.part===target));
+}
+async function generate(seed) {
+  const id=++version;
+  const short=$("style").value==="short";
+  const temperature=Number($("temp").value);
+  $("formLabel").textContent=short?"Short verse":"Free verse";
+  $("seed").value=String(seed);
+  $("status").textContent="";
+  $("again").disabled=$("copy").disabled=true;
+  $("sample").setAttribute("aria-busy","true");
+  try {
+    const text=await engine.write({seed,part,short,temperature});
+    if(id!==version)return;
+    $("sample").textContent=text;
+    $("settings").textContent="Seed "+seed+" · Temp "+temperature.toFixed(2);
+  } catch(e) {
+    if(id===version)$("status").textContent=e.message;
+  } finally {
+    if(id===version) {
+      $("again").disabled=$("copy").disabled=false;
+      $("sample").setAttribute("aria-busy","false");
+    }
+  }
+}
+
+data.sections.forEach((name,ix)=>{
+  $("part").add(new Option(roman[ix]+"   "+name,ix+1));
+  const group=document.createElement("optgroup");
+  group.label=name;
+  data.poems.forEach((p,i)=>{if(p.part===ix+1)group.append(new Option(p.number+"   "+p.title,i))});
+  $("index").append(group);
+});
+$("part").onchange=()=>goPart(Number($("part").value));
+$("prevPart").onclick=()=>goPart(part-1);
+$("nextPart").onclick=()=>goPart(part+1);
+$("index").onchange=()=>showBook(Number($("index").value));
+$("prev").onclick=()=>showBook(page-1);
+$("next").onclick=()=>showBook(page+1);
+$("again").onclick=()=>generate(crypto.getRandomValues(new Uint32Array(1))[0]);
+$("style").onchange=()=>generate(Number($("seed").value));
+$("temp").oninput=()=>{$("tempOut").value=Number($("temp").value).toFixed(2)};
+$("form").onsubmit=e=>{e.preventDefault();generate(Number($("seed").value))};
+$("copy").onclick=async()=>{
+  try {
+    await navigator.clipboard.writeText($("sample").textContent);
+    $("copyLabel").textContent="Copied";
+    setTimeout(()=>$("copyLabel").textContent="Copy",1600);
+  } catch(e) {
+    const range=document.createRange(),selection=getSelection();
+    range.selectNodeContents($("sample"));
+    selection.removeAllRanges();
+    selection.addRange(range);
+    $("status").textContent="Poem selected. Use your device’s Copy command.";
+  }
+};
+showBook(0);
+</script>
+</body>
+</html>

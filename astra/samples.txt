@@ -1,0 +1,73 @@
+THE WEIGHT OF A RIVER
+Eight selected samples from the trained model
+Short mode, temperature 0.88, top-p 0.94. No edits to the generated verse.
+
+
+1   First Crossing   /   seed 40
+
+how much for a tin of paper?
+how much for a piece of snow?
+
+the light goes for nothing.
+
+
+2   The Street of Trades   /   seed 48
+
+a wall of glass.
+a match of gold.
+
+all this for a white stone.
+
+
+3   Upstairs Over the Shop   /   seed 22
+
+the kitchen is full of years.
+one of them has gone
+into my mouth.
+
+you take it out with a spoon.
+
+
+4   The Long Holiday   /   seed 4
+
+at midnight we go
+from the yard to the world.
+
+the sparrow is still there
+with a single shoe.
+
+
+5   Letters From the Mouth   /   seed 13
+
+between my hand and yours
+there is a yard of ice.
+
+between your hand and mine
+a little line of rain.
+
+
+6   High Water   /   seed 37
+
+all night the tide goes on
+taking the world to pieces.
+
+after breakfast we put the clock
+back in the house.
+
+
+7   Winter Repairs   /   seed 7
+
+my father sits by the door.
+
+for the first time since spring
+i can see the wind
+on the stairs.
+
+
+8   Last Boat   /   seed 44
+
+i put my arm in yours
+and listen to the wind on the gate.
+
+all the shirts in the house
+have gone to sleep.

@@ -1,0 +1,523 @@
+# TIDE TABLES
+# A companion to The Weight of a River in eight parts.
+# In each piece choose a reading for each brace. Keep a repeated choice.
+# A 2 asks for a different choice from the same list. Each poem has two stanzas.
+
+@hour one | noon | midnight | night | six | ten | four | five | seven | three | two | eight
+@season winter | spring | summer
+@colour green | blue | brown | yellow | red | white | black | pink
+@metal silver | gold | brass | iron | glass
+@shape little | small | thin | long | big | heavy | narrow | dark | bright | white | black
+@count two | three | four | five | six | seven | eight | ten | eleven
+@river river | sea | water | tide
+@sky moon | sun | sky | wind | light | snow | rain | night
+@time in the morning | after lunch | on sunday | at noon | in the dark | after supper | on the way home | in the first light | before breakfast | at night | when the sun goes down | at midnight
+@there on the hill | down by the river | at the gate | on the other side | at the end of the street | in the shade | behind the mill | at the foot of the bridge | on the bank | behind the house | beside the road | on the stairs | in the garden | by the water | under the tree | on the wall
+@where in my pocket | in a paper bag | in the blue cup | under my hat | in my shoe | under the bed | in a little box | in my hand | in the pocket of my coat | in the back of the drawer | under my pillow | in the bottom of the boat
+@inside on the table | under the chair | in the kitchen | in the hall | beside the bed | by the window | on the floor | behind the stove | at the foot of the stairs | in the sink | on the back of the door | under the clock
+@near a cold hand | a little boat | a brown hat | a piece of glass | a blue flower | a white stone | a piece of paper | a yellow leaf | a small fish | a cup of tea | a single shoe | a red glove | a silver spoon | a green apple | a little bell | a dead match
+@some a hole | a door | a window | a name | a bell | a mouth | a key | a gate | a face | a place | a hand | a wheel | a clock | a heart
+@object glove | coin | nail | ring | button | spoon | stone | knife | key | bell | watch | match | pencil | comb | cup | belt | hat | book | leaf | letter | sock | brush | tooth
+@family father | mother | sister | brother | daughter | wife
+@place town | garden | hill | street | house | road | shop | field | bridge | world | harbour | kitchen | hotel | yard | mill
+@part hand | mouth | ear | foot | face | neck | knee | head | hair | wrist | thumb | heart | elbow
+@bird gull | blackbird | sparrow | moth | bee
+@stuff snow | water | rain | bread | money | milk | ice | string | light | paper | flour | coal | tea | smoke | wood | hair | glass | silver | fruit | mud
+@many shoes | stones | windows | coins | eggs | trees | hands | leaves | roses | birds | legs | ropes | fish | bells | keys | houses | shirts | apples | doors | years | letters
+@outcome to find the way home | to keep the dark out | to tell the time | to see the sea | to make a little room | to keep us warm | to give the birds a place to sit | to keep my feet dry | to see what the wind will do | to let the light come in
+@finish i have both hands free | the wind has gone to bed | there is no one on the road | the moon is coming up | the house is full of light | the door is standing open | the street is full of birds | the river has gone out | the boat is on its way | the world is very small | the little dog is home | it is time to go
+@what a wall of water | a yard of snow | a long green field | a little room | a square of sky | a road of yellow leaves | a small white house | a street of empty shops | a bed of roses | a wall of rain | a piece of the sea | a little fire | a length of string
+
+
+[1]
+@fare a little fire in a tin | a piano | a dog with a bad foot | a basket of eggs | the last two men in town | a bag of coal | a pair of shoes | a chair for my father | a yellow bicycle | a sack of flour | a man with a ladder | a clock | a book of words
+@go gull | moon | dog | wind | sun | tide | girl in the blue coat | man with the keys
+@cross under the bridge | across the water | from the other side | up the river | into the dark | out of the rain | out to sea | under the moon | down to the sea
+@deck on the boat | on the rail | on the landing stage | by the wheel | at the end of the rope | below the clock | at the foot of the mast | in the bow of the boat
+
+
+at {hour} we take {fare}
+{cross}.
+
+we bring back {near}.
+
+
+the {go} goes first.
+the {river} goes with it.
+
+who will take me {cross}?
+
+
+there is {near} {deck}.
+there is {what} between us.
+
+i pay the man to take me home.
+
+
+a {shape} boat
+with a {colour} door
+comes {cross}.
+
+my {family} waves from the window.
+
+
+i put my {part} out
+over the {river}.
+
+the {river} comes up
+to meet me.
+
+
+how much for {fare}?
+how much for {near}?
+
+the {go} goes for nothing.
+
+
+we leave the {place} at {hour}.
+we leave the {sky} {there}.
+
+{time} we come back
+for the {sky}.
+
+
+{time}
+a {bird} takes my place {deck}.
+
+i have to stand
+all the way {cross}.
+
+
+[2]
+@trade baker | man who takes the money | woman in the shop | man with the broom | boy with the ladder | man with the paint | girl behind the counter | man with the keys | woman with the yellow hair
+@wares a yard of | a little | a cup of | the last of the | a piece of | a load of | a bag of | a week of | a box of
+@cost a penny | a yellow penny | a good word | a little time | an hour of sleep | a paper flower | the price of a paper | the weight of a coin | a piece of bread
+@work cut the bread | paint the door | brush the floor | mend the shoes | count the money | put the chairs out | fold the paper | wind the clock | open the windows | bring the coal in | lock the gate
+@desk coat | door | shirt | shop | chair | box | table | clock | handle | window | wall | counter
+@measure yard | cup | foot | ton | week | ounce | pail | hand | hour | day | spoon
+
+
+the {trade} gives me {stuff}
+by the {measure}.
+
+i hold out both hands.
+
+
+give me {wares} {stuff}.
+give me {near}.
+
+i have {cost}
+left from yesterday.
+
+
+the {trade} has {some}
+in the middle of the {desk}.
+
+{time} i go to look.
+
+
+i {work}.
+you {work2}.
+
+between us we make {what}
+out of {stuff}.
+
+
+a {desk} of {metal}.
+a {object} of {metal2}.
+
+all this for {cost}.
+
+
+the {trade} goes home
+with {near}.
+
+the shop is open
+{outcome}.
+
+
+at {hour} we {work}.
+then we count the {many}.
+
+then we count them all again
+by the light of the {sky}.
+
+
+what does the {trade} do
+with the last of the {stuff}?
+
+look in the pocket
+of the {colour} coat.
+
+
+[3]
+@home kitchen | house | hall | yard | room | shop | drawer | bath | bed | little room upstairs
+@sound the clock | a bell | the kettle | somebody on the stairs | a dog at the door | the sea | the wind in the pipes | the baby | the man below us | rain on the roof | a dog in the street
+@action leave the light on | turn the key | take the clock down | open the door | put the cups out | put the kettle on | turn the pillow over | take my shoes off | put out the light | go up the stairs | let the dog in
+@pair bread and cheese | a knife and a fork | a jug and a cup | the little bed | a fire in the stove | a book of words | a red blanket | an apple cut in two | the light from the street
+
+
+{time} i can hear {sound}
+in the {home}.
+
+i {action}.
+now i can hear {sound2}.
+
+
+we have {pair}.
+we have {near}.
+
+what can we do
+with all this {stuff}?
+
+
+leave the {object} {inside}.
+leave the {sky} outside.
+
+tonight i want to sleep
+in a {home} of {metal}.
+
+
+the {home} is full of {many}.
+one of them has gone
+into my {part}.
+
+you take it out with a spoon.
+
+
+i {action}
+{outcome}.
+
+in the {home}
+{finish}.
+
+
+my {family} has put {near}
+{inside}.
+
+there is a little more {sky}
+in the {home} now.
+
+
+a {colour} cup
+on a {colour2} table.
+
+you have left me
+a small round sea of {stuff}.
+
+
+in the {home} we had {pair}.
+out in the {place} we had {what}.
+
+we slept with the door open.
+
+
+[4]
+@toy brown shoe | sheet of paper | piece of wood | kitchen chair | little drum | tin of paint | long rope | red shirt | paper bag | garden gate | yellow box | broken clock
+@play the king | a horse | a queen | the wind | a ship | a tree | a train | a fish | a dog | a grown man | a little house | the sun
+@field field | pond | marsh | lane | hill | bridge | long grass | wall | road | garden | gate
+@find in the grass | in the mud | in a tree | at the bottom of the pond | up on the roof | in the sand | behind the gate | on a piece of string | at the foot of the hill
+@older somebody | my father | the baker | the little dog | the boy from the shop | my mother | the girl in the blue coat | my brother | the old man on the bench
+
+
+we make a boat
+out of a {toy}.
+
+we sail all afternoon
+across the {field}.
+
+
+i will be {play}.
+you can be {play2}.
+
+we will take the {place}
+before we go home.
+
+
+my {family} and i find {near}
+{find}.
+
+we paint it {colour}
+and put it back.
+
+
+who put the {many} in a {toy}?
+
+we have till {hour}
+to find out.
+
+
+there is a {bird} in the {field}.
+there is a boy with a {toy}.
+
+the {bird} gets away.
+
+
+one for the {sky}.
+one for the {river}.
+
+one for the little {bird}
+that sits {there}.
+
+
+{time} we go
+from the {field} to the {place}.
+
+{older} is still there
+with {near}.
+
+
+we put {near}
+in a hole in the {field}.
+
+in the spring we will have
+a tree full of {many}.
+
+
+[5]
+@mail a letter | a word | a little money | the price of a fare | a photograph | a message | a piece of the sky | a little of the sea | the key to the house | the name of the town | a book | a map | a report on the weather
+@aboard a small green boat | a little house of glass | a shop that is always open | a light that comes and goes | a long line of white shirts | a dog with three legs | a tree that leans out over the sea | a hand above the water | a man with no shoes | a boat the size of my bed
+@missing the noise of the street | the smell of bread | the price of coal | your hand in my hand | the shape of the hill | the green of the water | the sound of the rain | the little bell above the door | the dog asleep on the stairs | your face in the window
+
+
+send me {mail}.
+send me {near}.
+
+i will keep them {where}
+until the end of {season}.
+
+
+i saw {aboard}
+{time}.
+
+i thought of you
+and the {object} i left {inside}.
+
+
+i have been away {count} years.
+
+i remember {missing}.
+i have to ask the way
+to the {place}.
+
+
+write to me {time}.
+tell me how the {place} looks
+in the {sky}.
+
+tell me who has my {object}.
+
+
+tell my {family}
+the {river} is {colour}.
+
+today i saw {aboard}.
+that is all the news.
+
+
+i send you {mail}
+{outcome}.
+
+if you have room
+send me {what}.
+
+
+your letter smells of {stuff}.
+i put it to my ear.
+
+i can hear {sound}
+{there}.
+
+
+between my hand and yours
+there is {what}.
+
+between your hand and mine
+a {shape} line of {stuff}.
+
+
+[6]
+@wreck the kitchen table | the gate | my good coat | the handle of the door | the white sheet | the little boat | the floor | the old chair | the lid of the pot | the wheel of a cart | the bed | the paper | the clock
+@storm the wind | the river | the rain | the water | the night | the sea | the dark | the tide
+@rise step | stair | window | door | landing | roof | gate | bed | road | bridge
+@save hold the ladder | take the children | hold the door | carry the bread | bring the boat | find the children | ring the bell | wake the men | pull the rope | hold my hand
+
+
+at {hour} the {river} is at the {rise}.
+at {hour2} it is at the {rise2}.
+
+we sit on the roof
+and wait for the {sky}.
+
+
+{storm} has taken {wreck}.
+{storm} has left us {near}.
+
+we keep it {outcome}.
+
+
+first we {save}.
+then we {save2}.
+
+then the {river} comes in
+and does the rest.
+
+
+i find {wreck}
+{there}.
+
+i find the {sky}
+in a cup of {stuff}.
+
+
+{storm} is in the house.
+it has my {object} in its mouth.
+
+it knows the way upstairs.
+
+
+there is a line of {stuff}
+across the {rise}.
+
+there is a line of {many}
+all the way to the {place}.
+
+
+{save}.
+{save2}.
+
+the {river} is coming up the road
+with {wreck} on its back.
+
+
+all night the {river} goes on
+taking the {place} to pieces.
+
+{time} we put {wreck}
+back {inside}.
+
+
+[7]
+@winter snow | ice | cold | rain | dark | wind
+@visit a cup of tea | the morning paper | a book to read | a pair of new shoes | a jug of water | bread and milk | a clean shirt | a bowl of soup | a bag of apples | a glass of water
+@white wall | bed | coat | hand | roof | shoe | flower | sheet | road | glove | door | tree
+@help takes my hand | turns the key | sits by the window | looks at the clock | goes back to sleep | puts a hand out | turns the light on | gets up to look | looks the other way | takes my arm
+
+
+the {winter} has made
+a {metal} {white}
+for the {place}.
+
+it will not last the day.
+
+
+my {family} is asleep.
+i bring {visit}
+and sit {inside}.
+
+outside the {winter} goes on.
+
+
+we mend the {white}
+with a piece of {stuff}.
+
+we leave a hole
+for the {sky}.
+
+
+the {white} is white.
+the {place} is white.
+
+i know the way home
+by {missing}.
+
+
+my {family} {help}.
+
+for the first time since {season}
+i can see the {sky}
+{there}.
+
+
+in the pocket of the {colour} coat
+i find {near}.
+
+in the other pocket
+it is still {season}.
+
+
+a {bird} on the {white}.
+a {colour} mark in the snow.
+
+the {bird} goes home
+without its {object}.
+
+
+all through the {winter}
+we keep {near}
+{inside}.
+
+now {finish}.
+
+
+[8]
+@night moon | night | dark | last light | wind | river | sea
+@late woman with the yellow dress | man who takes the rope | nurse in the blue coat | girl with the comb | boy with the dog | last man on the boat | man at the wheel | girl who takes the money
+@nightplace by the light of the moon | in the dark | at the end of the line | under the clock | on the way home | by the water | on the other side of the hill | on the last boat | at the end of the day
+@light light | little fire | star | bell | white hand | window | ship | yellow flower | eye | door
+@close leave the window open | let the boat go | put my hand in yours | take the long way home | pull my hat down | sit down in the dark | look the other way | pull the rope | go to sleep | turn the key | put my watch away
+
+
+the {late} {help}.
+the {night} comes in
+on the last boat.
+
+there is room for {near}.
+
+
+a {colour} {light}
+goes out {there}.
+
+a {colour2} {light}
+comes on in the {river}.
+
+
+wait for me {nightplace}.
+i will have {near}
+in my hand.
+
+i will have {what}
+in my pocket.
+
+
+{time} i {close}.
+
+the {night} has the shape
+of my {part}.
+
+
+one {light} for the {place}.
+one {light} for the {river}.
+
+one for the {late}
+who has to find the way home.
+
+
+i {close}
+and listen to {sound}.
+
+all the {many} in the {place}
+have gone to sleep.
+
+
+at {hour} the {night} is mine.
+i put it {where}.
+
+at {hour2} i give it back.
+
+
+the last boat takes {fare}
+{cross}.
+
+a piece of the {night}
+comes home with me.
