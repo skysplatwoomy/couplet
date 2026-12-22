@@ -1,0 +1,10 @@
+river: 18 of 29 subsequent lines appear in training, 0 of 10 excerpts match whole poems.
+poet: 0 of 30 subsequent lines appear in training, 0 of 10 excerpts match whole poems.
+GPT 6.3 Astra · 131 calls · 12,396,183 tokens · 75,909 output · 2375.852s
+Claude Opus 5.6 · 13 calls · 835,625 tokens · 27,502 output · 603.680s
+Both first-run traces, token totals, figure and training counts match.
+Astra / River at epoch 13 · 600,000 parameters · 19,040 texts
+Astra / River at epoch 11 · 600,000 parameters · 112 texts
+Opus / Poet at step 1,000 · 598,400 parameters · validation loss 1.4912
+Opus / Poet at step 2,000 · 598,400 parameters · validation loss 1.5315
+Both sets of ten draws and all published scores match.

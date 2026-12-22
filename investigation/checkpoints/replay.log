@@ -1,0 +1,26 @@
+(null): No such file or directory
+(null): No such file or directory
+(null): No such file or directory
+(null): No such file or directory
+598,400 parameters | 88 train / 10 held-out poems | 36,205 train chars | vocab 60 | AMD Radeon Graphics
+step   100  train 2.847  held-out 2.170      6s *
+step   200  train 2.002  held-out 1.792     11s *
+step   300  train 1.760  held-out 1.648     17s *
+step   400  train 1.620  held-out 1.573     22s *
+step   500  train 1.524  held-out 1.551     27s *
+step   600  train 1.454  held-out 1.517     32s *
+step   700  train 1.398  held-out 1.522     37s
+step   800  train 1.352  held-out 1.521     43s
+step   900  train 1.312  held-out 1.518     48s
+step  1000  train 1.276  held-out 1.529     53s
+step  1100  train 1.248  held-out 1.527     58s
+step  1200  train 1.220  held-out 1.531     64s
+step  1300  train 1.198  held-out 1.540     69s
+step  1400  train 1.180  held-out 1.543     74s
+step  1500  train 1.164  held-out 1.546     79s
+step  1600  train 1.148  held-out 1.557     85s
+step  1700  train 1.140  held-out 1.553     90s
+step  1800  train 1.134  held-out 1.557     95s
+step  1900  train 1.128  held-out 1.559    100s
+step  2000  train 1.123  held-out 1.561    105s
+best held-out loss 1.517

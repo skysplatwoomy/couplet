@@ -8,7 +8,7 @@ I gave **GPT 6.3 Astra** at **persistent effort** and **Claude Opus 5.6** at **h
 
 Each assistant wrote its own poems, designed a small Transformer, trained it from scratch and picked a checkpoint. The effort settings belong to the assistants. The two tiny models that came out of those sessions are **River** and **Poet**.
 
-[What Astra built](astra/) · [What Opus built](opus/) · [Training decisions](experiment/decisions.md) · [Try the blind reading](experiment/blind.md) · [All scores](experiment/) · [Hugging Face weights](https://huggingface.co/splatwoomy/couplet)
+[What Astra built](astra/) · [What Opus built](opus/) · [Training decisions](experiment/decisions.md) · [Try the blind reading](experiment/blind.md) · [All scores](experiment/) · [Poet investigation](investigation/) · [Hugging Face weights](https://huggingface.co/splatwoomy/couplet)
 
 ## From the prompt to the first completed answer
 
@@ -55,6 +55,18 @@ A separate **GPT 6.3 Astra** session at **medium effort** rated ten anonymous pa
 
 This is one comparison of two finished generators. The training sets, units of prediction and sampling rules differ. Astra also designed the comparison and supplied the judge, and the two assistants used different effort settings. Ten scores from one judge cannot settle which assistant is better at building models or isolate the effect of effort.
 
+## Why did Poet score so low?
+
+**Poet’s own generator reproduced all ten graded excerpts.** A second run of the original trainer showed the same pattern of overfitting. The [follow-up investigation](investigation/) found no evidence of deliberate underperformance.
+
+GPT 6.3 Astra ran eight controlled training experiments using Poet’s architecture. Adding River’s short forms helped the network predict new examples of those forms but hurt its predictions on held-out poems from the source book. This happened in all four paired comparisons.
+
+There was also room to improve Poet without retraining. On 20 fresh openings, using the final checkpoint, a lower temperature and a space after the prompt closed 48–54% of the gap to River on two measures of word predictability. Repeated three-word sequences rose from 3 to 18 excerpts out of 160. The original poetry grades stand.
+
+[Read the findings and methods](investigation/README.md) · [Download the interactive report](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Browse 4,800 new continuations](investigation/results/) · [Inspect the ten follow-up checkpoints](investigation/checkpoints/)
+
+Open the downloaded HTML file in a browser to compare the same opening and seed side by side, with lines found in training highlighted. It works offline.
+
 ## Try it locally
 
 The checkpoints are in this repository. A CPU is enough. These commands use Python 3.13 and [uv](https://docs.astral.sh/uv/) on Linux.
@@ -81,9 +93,10 @@ Open [the playground](http://127.0.0.1:8792/) to try a new line, pass one model�
 ```bash
 .venv/bin/python -m tools.verify
 .venv/bin/python astra/verify.py --audit
+.venv/bin/python investigation/verify.py
 ```
 
-The first command reconstructs the text exports, checks the timing and token counts, verifies all four checkpoints, replays all twenty samples and recomputes the scores. The second runs the additional River tests, including a 384-poem repetition audit. Different math libraries can cause sampling to diverge even with a fixed seed.
+The first command reconstructs the text exports, checks the timing and token counts, verifies the four original checkpoints, replays all twenty samples and recomputes the scores. The second runs the additional River tests, including a 384-poem repetition audit. The third checks the follow-up weights and rebuilds the measurements and reader in memory or temporary files. Different math libraries can cause sampling to diverge even with a fixed seed.
 
 ## Sharing and reuse
 

@@ -23,7 +23,7 @@ I gave **GPT 6.3 Astra at persistent effort** and **Claude Opus 5.6 at high effo
 
 Each assistant wrote its own training data, built and trained a small autoregressive Transformer from scratch, and selected a checkpoint. The resulting models complete English verse. The two branches share the brief and hardware. They have separate vocabularies, architectures and training sets.
 
-[GitHub project](https://github.com/skysplatwoomy/couplet) · [Training decisions and plots](https://github.com/skysplatwoomy/couplet/blob/main/experiment/decisions.md) · [Read all twenty samples](https://github.com/skysplatwoomy/couplet/tree/main/experiment)
+[GitHub project](https://github.com/skysplatwoomy/couplet) · [Training decisions and plots](https://github.com/skysplatwoomy/couplet/blob/main/experiment/decisions.md) · [Read all twenty samples](https://github.com/skysplatwoomy/couplet/tree/main/experiment) · [Poet investigation](https://github.com/skysplatwoomy/couplet/tree/main/investigation)
 
 ## From the prompt to the first completed answer
 
@@ -89,6 +89,18 @@ The [line audit](https://huggingface.co/splatwoomy/couplet/blob/main/experiment/
 
 The training volumes and decoding methods differ substantially. The same model family built River and judged the pairs, and the builders used different effort settings. This small experiment cannot determine whether one assistant or effort setting is generally better. [Open the blind pairs](https://huggingface.co/splatwoomy/couplet/blob/main/duel/eval/blind.json) or [inspect the full report](https://huggingface.co/splatwoomy/couplet/blob/main/duel/public/results.json).
 
+## Why did Poet score so low?
+
+Poet’s own generator reproduced all ten of its judged excerpts. A fresh run of the original trainer also overfit the small book. The [follow-up by GPT 6.3 Astra](https://github.com/skysplatwoomy/couplet/tree/main/investigation) found no evidence of deliberate underperformance.
+
+The study includes **4,800 new continuations** and **ten additional SafeTensors checkpoints**. Two snapshots come from a fresh run of the original trainer. Eight controlled runs use Poet’s 598,400-parameter character network, two books, two initialization seeds and either zero or 18,928 short variations. Adding the variations helped predictions on new examples of the same forms and hurt predictions on the source book’s held-out poems in all four comparisons.
+
+On 20 new openings, Poet’s original final checkpoint at temperature 0.5 with a trailing space closed 48–54% of the gap to River on two measures of word predictability. Repeated three-word sequences rose from 3 to 18 excerpts out of 160. The original poetry grades are unchanged.
+
+[Download the offline reader](https://huggingface.co/splatwoomy/couplet/resolve/main/investigation/report.html?download=true) · [Follow-up weights and logs](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/checkpoints) · [Samples and measurements](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/results) · [Study design](https://huggingface.co/splatwoomy/couplet/blob/main/investigation/plan.md)
+
+Open the downloaded HTML file in your browser to compare text at matching seeds and see which lines occurred in training. All examples and figures are embedded.
+
 ## Try it locally
 
 These custom PyTorch architectures use the included sampler. Use Python 3.13 on Linux. The following example downloads a local snapshot, installs the CPU build used for verification and runs the first comparison. Inspect the [source](https://huggingface.co/splatwoomy/couplet/tree/main) before executing downloaded code.
@@ -101,6 +113,7 @@ uv pip install --index https://download.pytorch.org/whl/cpu 'torch==2.10.0+cpu'
 uv pip install -r requirements.txt
 .venv/bin/python compare.py "The first snow" --seed 878007874
 .venv/bin/python -m tools.verify
+.venv/bin/python investigation/verify.py
 .venv/bin/python -m duel.server
 ```
 
@@ -108,7 +121,7 @@ Open the playground at `http://127.0.0.1:8792/`. It generates on CPU and display
 
 ## Files and provenance
 
-Each checkpoint has a SafeTensors file plus a JSON sidecar containing all non-tensor fields, including token order, the original checkpoint digest and the SafeTensors digest.
+Each checkpoint has a SafeTensors file plus a JSON sidecar containing all non-tensor fields, including token order, the original checkpoint digest and the SafeTensors digest. The table covers the four original checkpoints. The [ten follow-up checkpoints](https://huggingface.co/splatwoomy/couplet/tree/main/investigation/checkpoints) have a separate [index of runs and validation results](https://github.com/skysplatwoomy/couplet/tree/main/investigation/checkpoints).
 
 | Role | Weights | Metadata |
 | --- | --- | --- |

@@ -7,6 +7,15 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 PATHS = ("astra/river.pt", "astra/book_only/river.pt", "opus/poet.pt", "opus/poet_last.pt")
+INVESTIGATION_PATHS = tuple(
+    f"investigation/checkpoints/{name}.pt"
+    for name in (
+        "replay", "replay_last",
+        *(f"{book}{forms}_{seed}" for book in ("astra", "opus")
+          for forms in ("", "_forms") for seed in (41, 97)),
+    )
+)
+ALL_PATHS = PATHS + INVESTIGATION_PATHS
 
 
 def digest(path):

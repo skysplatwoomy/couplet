@@ -1,0 +1,101 @@
+(null): No such file or directory
+(null): No such file or directory
+(null): No such file or directory
+(null): No such file or directory
+AMD Radeon Graphics gfx1102 (8514437120, 8573157376)
+opus_41 starting 88 poems per pool. Initial weights f410e61b784e
+opus_41 ·  100 · train 2.8306 · 7.4s
+opus_41 ·  200 · train 1.9404 · 12.9s
+opus_41 ·  300 · train 1.6922 · 19.4s
+opus_41 ·  400 · train 1.5592 · 25.0s
+opus_41 ·  500 · train 1.4674 · 30.6s
+opus_41 ·  600 · train 1.3974 · 36.2s
+opus_41 ·  700 · train 1.3426 · 41.8s
+opus_41 ·  800 · train 1.2925 · 47.3s
+opus_41 ·  900 · train 1.2562 · 52.9s
+opus_41 · 1000 · train 1.2171 · 58.5s
+opus_41 {'opus': 1.46, 'astra': 1.617, 'forms': 1.587}
+opus_forms_41 starting 1544 poems per pool. Initial weights f410e61b784e
+opus_forms_41 ·  100 · train 2.7556 · 5.6s
+opus_forms_41 ·  200 · train 1.7134 · 11.2s
+opus_forms_41 ·  300 · train 1.4487 · 16.8s
+opus_forms_41 ·  400 · train 1.2735 · 22.4s
+opus_forms_41 ·  500 · train 1.1552 · 28.0s
+opus_forms_41 ·  600 · train 1.0710 · 33.0s
+opus_forms_41 ·  700 · train 1.0029 · 37.8s
+opus_forms_41 ·  800 · train 0.9520 · 42.5s
+opus_forms_41 ·  900 · train 0.9223 · 47.5s
+opus_forms_41 · 1000 · train 0.8764 · 52.4s
+opus_forms_41 {'opus': 1.636, 'astra': 1.735, 'forms': 0.543}
+astra_41 starting 112 poems per pool. Initial weights f410e61b784e
+astra_41 ·  100 · train 2.8005 · 4.9s
+astra_41 ·  200 · train 1.8887 · 9.8s
+astra_41 ·  300 · train 1.6633 · 14.7s
+astra_41 ·  400 · train 1.5110 · 19.7s
+astra_41 ·  500 · train 1.3983 · 24.6s
+astra_41 ·  600 · train 1.3160 · 29.6s
+astra_41 ·  700 · train 1.2500 · 34.5s
+astra_41 ·  800 · train 1.1910 · 39.4s
+astra_41 ·  900 · train 1.1419 · 44.3s
+astra_41 · 1000 · train 1.0955 · 50.0s
+astra_41 {'opus': 1.874, 'astra': 1.496, 'forms': 1.23}
+astra_forms_41 starting 1568 poems per pool. Initial weights f410e61b784e
+astra_forms_41 ·  100 · train 2.7333 · 5.3s
+astra_forms_41 ·  200 · train 1.6675 · 10.5s
+astra_forms_41 ·  300 · train 1.3795 · 16.1s
+astra_forms_41 ·  400 · train 1.2038 · 21.9s
+astra_forms_41 ·  500 · train 1.0806 · 27.7s
+astra_forms_41 ·  600 · train 1.0052 · 33.4s
+astra_forms_41 ·  700 · train 0.9405 · 39.2s
+astra_forms_41 ·  800 · train 0.8854 · 45.0s
+astra_forms_41 ·  900 · train 0.8495 · 50.8s
+astra_forms_41 · 1000 · train 0.8147 · 56.6s
+astra_forms_41 {'opus': 2.142, 'astra': 1.713, 'forms': 0.533}
+astra_forms_97 starting 1568 poems per pool. Initial weights 201c8c390af2
+astra_forms_97 ·  100 · train 2.7050 · 5.9s
+astra_forms_97 ·  200 · train 1.6637 · 11.7s
+astra_forms_97 ·  300 · train 1.3680 · 17.6s
+astra_forms_97 ·  400 · train 1.1884 · 23.4s
+astra_forms_97 ·  500 · train 1.0741 · 29.2s
+astra_forms_97 ·  600 · train 0.9924 · 35.0s
+astra_forms_97 ·  700 · train 0.9335 · 41.0s
+astra_forms_97 ·  800 · train 0.8964 · 46.8s
+astra_forms_97 ·  900 · train 0.8572 · 52.6s
+astra_forms_97 · 1000 · train 0.8283 · 58.5s
+astra_forms_97 {'opus': 2.216, 'astra': 1.727, 'forms': 0.542}
+astra_97 starting 112 poems per pool. Initial weights 201c8c390af2
+astra_97 ·  100 · train 2.7727 · 5.8s
+astra_97 ·  200 · train 1.8869 · 11.7s
+astra_97 ·  300 · train 1.6486 · 17.7s
+astra_97 ·  400 · train 1.4968 · 23.6s
+astra_97 ·  500 · train 1.3902 · 29.6s
+astra_97 ·  600 · train 1.3117 · 35.7s
+astra_97 ·  700 · train 1.2453 · 41.7s
+astra_97 ·  800 · train 1.1901 · 47.5s
+astra_97 ·  900 · train 1.1440 · 53.3s
+astra_97 · 1000 · train 1.1042 · 58.8s
+astra_97 {'opus': 1.887, 'astra': 1.493, 'forms': 1.216}
+opus_forms_97 starting 1544 poems per pool. Initial weights 201c8c390af2
+opus_forms_97 ·  100 · train 2.7291 · 5.4s
+opus_forms_97 ·  200 · train 1.7177 · 11.3s
+opus_forms_97 ·  300 · train 1.4466 · 17.3s
+opus_forms_97 ·  400 · train 1.2726 · 23.1s
+opus_forms_97 ·  500 · train 1.1522 · 29.0s
+opus_forms_97 ·  600 · train 1.0579 · 34.9s
+opus_forms_97 ·  700 · train 1.0127 · 40.7s
+opus_forms_97 ·  800 · train 0.9583 · 47.6s
+opus_forms_97 ·  900 · train 0.9220 · 53.5s
+opus_forms_97 · 1000 · train 0.8858 · 59.4s
+opus_forms_97 {'opus': 1.63, 'astra': 1.724, 'forms': 0.56}
+opus_97 starting 88 poems per pool. Initial weights 201c8c390af2
+opus_97 ·  100 · train 2.8000 · 5.9s
+opus_97 ·  200 · train 1.9470 · 11.7s
+opus_97 ·  300 · train 1.7075 · 17.6s
+opus_97 ·  400 · train 1.5657 · 22.7s
+opus_97 ·  500 · train 1.4628 · 27.6s
+opus_97 ·  600 · train 1.3894 · 32.5s
+opus_97 ·  700 · train 1.3333 · 37.3s
+opus_97 ·  800 · train 1.2828 · 42.3s
+opus_97 ·  900 · train 1.2442 · 47.2s
+opus_97 · 1000 · train 1.2092 · 52.0s
+opus_97 {'opus': 1.483, 'astra': 1.604, 'forms': 1.574}

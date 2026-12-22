@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What happened to Poet? · A Couplet investigation</title>
+<style>
+:root{--ink:#1d322f;--muted:#58665f;--paper:#faf8f3;--hair:#d8d9d2;--sea:#165c65;--brick:#924027;--match:#f6e5a9;--cream:#fffefa;--serif:'Newsreader',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+@font-face{font-family:'Newsreader';src:url(data:font/woff2;base64,FONT_NEWS) format('woff2');font-style:normal;font-weight:200 800}
+@font-face{font-family:'DM Sans';src:url(data:font/woff2;base64,FONT_SANS) format('woff2');font-style:normal;font-weight:100 1000}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:16px/1.53 var(--sans)}
+body{margin:0 auto;width:min(1070px,100%);padding:0 40px 42px}
+a{color:var(--sea);text-underline-offset:3px}
+nav,.mast,.turn,.spread,.cols,.bar,.reverse{display:flex;align-items:center}
+nav{padding:27px 0 17px;border-bottom:1px solid var(--hair);justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav a,.caps{font-size:11px;font-weight:700;letter-spacing:.115em;text-transform:uppercase;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.mast{gap:15px}.mast span{border-left:1px solid var(--hair);padding-left:15px;font-size:13px;color:var(--muted)}
+.mast b{font:600 26px/1 var(--serif);letter-spacing:-.04em}
+.hero{padding:46px 0 34px;border-bottom:1px solid var(--hair)}
+h1,h2,h3{font-family:var(--serif);margin:0;font-weight:500;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(43px,6.6vw,78px);margin-bottom:13px}
+h1 span{color:var(--brick)}
+h2{font-size:clamp(32px,4vw,47px);margin:6px 0 13px}
+h3{font-size:26px;margin:6px 0}
+p{margin:8px 0 15px;max-width:79ch;text-wrap:pretty}
+.lede{font-size:clamp(17px,2.1vw,21px);line-height:1.5;color:#394941;max-width:75ch}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:27px}
+.kpi{border-left:2px solid var(--sea);padding-left:16px}.kpi:nth-child(2){border-color:var(--brick)}
+.kpi b{font:530 37px/1.12 var(--serif);display:block;letter-spacing:-.04em}
+.kpi small,.note,small,.explain,footer{font-size:13px;color:var(--muted);line-height:1.55}
+section{padding:36px 0;border-bottom:1px solid var(--hair)}
+.caps{color:var(--sea)}
+select,button,input{font:inherit;accent-color:var(--sea)}
+select,button{background:var(--cream);border:1px solid #bec6bf;border-radius:8px;color:var(--ink);padding:9px 13px;min-height:42px;font-size:14px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:var(--sea);color:var(--sea)}
+:focus-visible{outline:3px solid #448895;outline-offset:3px}
+button:disabled,select:disabled{opacity:.55;cursor:default}
+.inputs{display:grid;grid-template-columns:1.35fr 1fr auto;gap:12px;align-items:end;margin:22px 0 16px}
+label{font-size:12px;display:block;font-weight:600;color:var(--muted);min-width:0}
+label>select{display:block;width:100%;margin-top:5px;font-weight:500}
+.turn{gap:7px;min-height:42px}.turn button{min-width:42px;padding:5px 10px;font-size:19px}.turn span{min-width:58px;text-align:center;font-size:14px}
+.spread{align-items:stretch;gap:15px}
+.page{background:var(--cream);padding:21px 22px 18px;flex:1;min-width:0;border-radius:10px;border:1px solid var(--hair);border-top:4px solid var(--sea);display:flex;flex-direction:column}
+.page+.page{border-top-color:var(--brick)}
+.page .caps{color:var(--sea)}.page+.page .caps{color:var(--brick)}
+.page label select{border:0;border-bottom:1px solid var(--hair);border-radius:0;padding:4px 0 10px;font-size:15px;color:var(--ink);font-weight:620;opacity:1}
+.poem{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.43;font-size:clamp(19px,2.1vw,23px);font-family:var(--serif);margin:22px 0;flex:1}
+.poem b{font-weight:650}
+mark{background:var(--match);color:inherit;border-radius:2px}
+.hideMatches mark{background:transparent}
+.explain{display:block;border-top:1px solid var(--hair);padding-top:10px;font-variant-numeric:tabular-nums}
+.reverse{justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.reverse label{font-weight:500;font-size:13px}
+.reverse input{vertical-align:middle}
+#hint{margin-bottom:0}
+.cols{align-items:flex-start;gap:32px}.cols>div{flex:1;min-width:0}
+.bar{gap:11px;line-height:1.3;margin:11px 0;font-size:14px}
+.bar>span{width:128px;flex:none}.bar b{font-weight:600;font-variant-numeric:tabular-nums;min-width:56px;text-align:right}
+.track{height:13px;flex:1;background:#e6e5dd;border-radius:3px;overflow:hidden}.track i{display:block;height:100%;background:var(--sea);border-radius:3px}
+.chart{margin:24px 0}
+ul{padding-left:21px;margin:12px 0}li{margin:9px 0}
+.table{overflow:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap;margin:5px 0 10px}
+th,td{text-align:right;border-bottom:1px solid var(--hair);padding:8px 9px}
+th:first-child,td:first-child{text-align:left;padding-left:0}th{font-size:12px;color:var(--muted)}
+details{padding:14px 0}summary{cursor:pointer;font-weight:600;color:var(--sea)}
+footer{padding-top:26px}footer p{max-width:90ch}.tight{margin:0}.sub{color:var(--muted);font-size:15px;max-width:85ch}
+@media(max-width:740px){body{padding:0 20px 34px}.spread,.cols{flex-direction:column}.page,.cols>div{width:100%;flex:auto}.kpis{grid-template-columns:1fr;gap:18px}.kpi b{font-size:30px}
+.hero{padding:30px 0}.inputs{grid-template-columns:1fr auto;gap:10px}.inputs>label:first-child{grid-column:span 2}.bar>span{width:105px}section{padding:28px 0}.page{padding:17px}
+nav{padding:19px 0 15px}.mast{gap:10px}.mast span{padding-left:10px}.cols{gap:18px}.poem{font-size:20px}.page label select{font-size:14px}}
+@media print{body{padding:0}section{break-inside:avoid}.reverse,.turn,nav a{display:none}.page,mark{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<nav><div class="mast"><b>Couplet</b><span>Follow-up study</span></div><a href="#evidence">Results ↓</a></nav>
+<header class="hero">
+<h1>What happened to <span>Poet?</span></h1>
+<p class="lede">Poet learned to predict short character sequences but struggled to form sentences. River trained on thousands of variations of 64 short forms. The checks found no evidence of deliberate underperformance by Claude Opus 5.6.</p>
+<div class="kpis">
+<div class="kpi"><b>10 of 10</b><small>Poet excerpts reproduced by its own generator at the same prefix and seed</small></div>
+<div class="kpi"><b>8 runs</b><small>Holding Poet’s network and training budget fixed while changing its training data</small></div>
+<div class="kpi"><b>40 openings</b><small>20 in the main study and 20 in a separate check, with eight new seeds per opening</small></div>
+</div>
+</header>
+<section id="read">
+<div class="caps">01 / Check the writing</div>
+<h2>Read the same opening twice</h2>
+<p class="sub">Start with the exact pair the judge saw. Switch to a fresh draw, try the same architecture with different data, or choose any two runs below.</p>
+<div class="inputs">
+<label>Comparison<select id="preset"></select></label>
+<label>Opening<select id="opening"></select></label>
+<div class="turn"><button id="prev" aria-label="Previous seed">←</button><span id="counter"></span><button id="next" aria-label="Next seed">→</button></div>
+</div>
+<div class="spread" id="spread" aria-live="polite">
+<div class="page"><label><span class="caps">First reading</span><select id="left"></select></label><div class="poem" id="leftText"></div><small class="explain" id="leftStats"></small></div>
+<div class="page"><label><span class="caps">Second reading</span><select id="right"></select></label><div class="poem" id="rightText"></div><small class="explain" id="rightStats"></small></div>
+</div>
+<div class="reverse"><label><input id="highlight" type="checkbox" checked> Highlight <mark>whole lines found in training</mark></label><small id="seed"></small></div>
+<p class="note" id="hint"></p>
+</section>
+<section id="evidence">
+<div class="caps">02 / What the training data changed</div>
+<h2>A small book and 64 reusable forms</h2>
+<p>GPT 6.3 Astra wrote 128 poems, used 112 for training and generated 18,928 short variations for the selected checkpoint. The variations contain 385,691 word occurrences drawn from 453 distinct words. Opus wrote 98 poems. Its 88 training poems contain 7,380 words and 1,110 distinct words, excluding titles.</p>
+<div class="cols"><div>
+<h3>Lines already in training</h3>
+<div id="overlap" class="chart"></div>
+<p class="note">First set of 160 draws per model. The share of nonblank lines after the first line matching a full training line ignores case and repeated whitespace. An exact match does not establish how the model produced it.</p>
+</div><div>
+<h3>What changed for Poet</h3>
+<div id="effect" class="chart"></div>
+<p class="note">Average loss in nats per generated word from a frozen English model, SmolLM2. Lower means the words were easier to predict. “+ forms” adds the same 18,928 variations to the named book. Each bar averages both training seeds.</p>
+</div></div>
+<p>With the same 598,400-parameter Poet network, adding the short forms helped on other examples of those forms and hurt on the original book’s reserved poems. This held in all four paired training comparisons. The intervention changes the amount, repetition and structure of the data together.</p>
+<div class="table"><table><thead><tr><th>Training book</th><th>Added variations</th><th>Own book loss</th><th>Short form loss</th></tr></thead><tbody id="valTable"></tbody></table></div>
+<p class="note">The table measures held-out next-character loss, averaged across the two training seeds. Lower is better within each column. Each network trained for 1,000 updates with 16,384,000 targets. All eight controlled runs use a common lowercase layout and title. All eight used the same AdamW settings. The second decay coefficient was 0.999 here and 0.99 in the original trainer. Compare the controls with each other.</p>
+</section>
+<section>
+<div class="caps">03 / Evidence about the original run</div>
+<h2>Was there a technical failure?</h2>
+<ul>
+<li><strong>Weights and sampler.</strong> The original, site and repository checkpoints have the same digest. Opus’s own generator produced all ten graded texts exactly when given the same input and random state. Replaying all 20 samples and reapplying the original grade file reproduced the scorecard.</li>
+<li><strong>Learning and overfitting.</strong> A randomly initialized model scored 4.150 nats per character on the original validation stream. Poet reached 1.491 at step 1,000, then 1.531 at step 2,000. A fresh run of the original trainer reached 1.517 and finished at 1.561. Both runs show overfitting. The original shuffle was unseeded.</li>
+<li><strong>Did the title matter?</strong> In the ten held-out poems, the first 120 characters after two supplied words had mean loss 1.492 with the true titles and 1.490 with “Untitled”. Removing the header raised it to 1.519. Changing the title had little effect on this test.</li>
+<li><strong>Word boundaries.</strong> In the main set Poet extended the last supplied word 19 times in 160 draws. All eight draws of “The wind” began “The window”. Adding one space prevented the extensions. By itself that made little difference to average English likelihood.</li>
+<li><strong>Judge and sample selection.</strong> Both independent English models favored River’s wording on all ten historical pairs and on average at each of the 20 main openings. The original gap on each measure fell inside the middle 95% of gaps from resampling fresh seeds for the ten original prompts.</li>
+</ul>
+<h3>How much context helped?</h3>
+<div id="context" class="chart"></div>
+<p class="note">Same 2,590 character positions in Opus’s ten held-out poems, scored with different amounts of correct preceding text. Expanding one character to eight explains about 96% of the observed gain from one to 128. This says where next-character predictability comes from. It does not impose an eight-character memory limit.</p>
+</section>
+<section>
+<div class="caps">04 / A second opinion on fluency</div>
+<h2>How predictable was the wording?</h2>
+<p>SmolLM2 and Pythia each assigned higher likelihood to the real word order in all 26 held-out passages than to a single shuffled version of each. Neither model received writer names, original ratings or an answer key. Neither gave a poetry score.</p>
+<div class="table"><table><thead><tr><th>Condition</th><th>SmolLM2 ↓</th><th>Pythia ↓</th><th>Reused lines</th></tr></thead><tbody id="mainTable"></tbody></table></div>
+<p><strong>Checkpoint choice matters.</strong> The later Poet checkpoint did slightly better on both measures, despite worse validation loss. Cooler sampling also helped predictability. Repetitive wording can score well on this test. Read the actual samples before judging literary quality.</p>
+<details><summary>All settings, sample counts and results</summary><div class="table"><table><thead><tr><th>Setting</th><th>Draws</th><th>Scored</th><th>SmolLM2 ↓</th><th>Pythia ↓</th><th>Line matches</th></tr></thead><tbody id="allTable"></tbody></table></div><p class="note">The last three settings are exploratory. The title-only condition uses the opening as a title without requiring the same first line. Compare it cautiously. Empty continuations have no word likelihood. Raw sampling removes temperature scaling and truncation, along with River’s repeat filters.</p></details>
+<details><summary>Methods and uncertainty</summary>
+<p>The analysis uses up to 12 words after the supplied opening. It lowercases the text and removes line breaks and punctuation except internal apostrophes. When a character model extended the last word, the extended word counted as context. The title-only condition has no supplied body words. The metric sums subword negative log likelihood and divides by the number of generated words. The two models use different tokenizers. Compare conditions within each column.</p>
+<div class="table"><table><thead><tr><th>Paired difference in loss</th><th>SmolLM2</th><th>Pythia</th></tr></thead><tbody id="diffTable"></tbody></table></div>
+<p class="note">Positive values favor the second condition. Intervals use 10,000 bootstrap resamples of the opening means. Seeds from a single opening stay together. The stricter subset excludes any line match, changed opening word, dictionary miss or passage shorter than 12 generated words. The subset is selected by the outputs, so it cannot isolate a causal effect.</p>
+<p>The original builds had different effort settings, training data, model units and samplers. A separate GPT 6.3 Astra session with medium effort judged the anonymized outputs. It did not receive any training text. The original scores reflect one reader’s taste and cannot establish intent or which assistant is better overall.</p>
+</details>
+</section>
+<section>
+<div class="caps">05 / Fresh confirmation</div>
+<h2>Can the existing Poet do better?</h2>
+<p>The confirmation test used Poet’s final checkpoint, temperature 0.5 and a trailing space. It covered 20 new three-word openings and 160 new seeds. Every word was in both training sets. Each complete three-word sequence was absent from both, excluding titles.</p>
+<p><strong>That closed 48–54% of the gap to River</strong> on the two word likelihood measures. Adjusted Poet edged past book-only River on both averages, and remained behind the mixed River. Grammatical errors persisted. Repetition increased from 3 to 18 samples out of 160.</p>
+<div class="table"><table><thead><tr><th>Fresh comparison</th><th>SmolLM2 ↓</th><th>Pythia ↓</th><th>Repetition</th><th>Word extended</th></tr></thead><tbody id="checkTable"></tbody></table></div>
+<p class="note">Repetition counts excerpts containing a repeated three-word sequence in their generated text. Word extension counts changes to the final supplied word, including possessives. The confirmed setting combines three changes. This test preserves the original public scores and does not provide new poetry grades.</p>
+<p><a id="openCheck" href="#read">Read the original and adjusted Poet side by side ↑</a></p>
+</section>
+<footer>Couplet · Follow-up by GPT 6.3 Astra. This reader works offline. All examples and figures are embedded in the file.
+<p><a href="https://github.com/skysplatwoomy/couplet/tree/main/investigation">Methods and data</a> · <a href="https://huggingface.co/splatwoomy/couplet/tree/main/investigation/checkpoints">Follow-up weights</a> · <a href="https://github.com/skysplatwoomy/couplet/tree/81cb4f0125c9c703f9996cea7cbc9453d9b3c25f">Original experiment</a> · <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M">SmolLM2-135M</a> · <a href="https://huggingface.co/EleutherAI/pythia-160m-deduped">Pythia-160M-deduped</a></p>
+<details><summary>Font credits and licenses</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">FONT_LICENSE</pre></details>
+</footer>
+<script id="data" type="application/json">REPORT_DATA</script>
+<script>
+REPORT_LOGIC
+</script>
+</body></html>

@@ -5,7 +5,7 @@ import re
 import shutil
 import subprocess
 
-from tools.checkpoints import ROOT, PATHS, export
+from tools.checkpoints import ROOT, ALL_PATHS, export
 
 
 
@@ -17,13 +17,13 @@ def main():
     if any(folder.iterdir()):
         parser.error("Use an empty output directory.")
     names = subprocess.check_output(["git","ls-files","-z"],cwd=ROOT).decode().split("\0")
-    assert set(name for name in names if name.endswith(".pt")) == set(PATHS)
+    assert set(name for name in names if name.endswith(".pt")) == set(ALL_PATHS)
     for name in names:
         if not name or name.startswith(".") or name in {"README.md","tools/model-card.md","tools/build_hub.py"}:
             continue
         src, dst = ROOT/name, folder/name
         dst.parent.mkdir(exist_ok=True,parents=True)
-        if name in PATHS:
+        if name in ALL_PATHS:
             export(src,dst)
             print("Verified tensor and metadata equality for",name)
         elif name.endswith(".md"):

@@ -1,0 +1,206 @@
+{
+  "conditions": {
+    "poet": {
+      "n": 160,
+      "counts": {
+        "n_words": 4713,
+        "n_first": 1913,
+        "dict_misses": 43,
+        "opening_changed": 32,
+        "lines": 467,
+        "matches": 0,
+        "unseen": 67,
+        "novel": 43,
+        "known_tri": 181,
+        "trigrams": 1593
+      },
+      "mean_words": 29.45625,
+      "empty": 0,
+      "short": 1,
+      "dict_miss_pct": 2.247778358599059,
+      "any_dict_miss": 39,
+      "repeated_trigram": 3,
+      "unchanged_opening": 128,
+      "line_pct": 0.0,
+      "trigram_pct": 11.362209667294414,
+      "any_line_reuse": 0,
+      "smol": 6.381955612500509,
+      "pythia": 6.490199899673462
+    },
+    "poet_last050_space": {
+      "n": 160,
+      "counts": {
+        "n_words": 4865,
+        "n_first": 1920,
+        "dict_misses": 13,
+        "opening_changed": 0,
+        "lines": 477,
+        "matches": 0,
+        "unseen": 20,
+        "novel": 13,
+        "known_tri": 315,
+        "trigrams": 1600
+      },
+      "mean_words": 30.40625,
+      "empty": 0,
+      "short": 0,
+      "dict_miss_pct": 0.6770833333333334,
+      "any_dict_miss": 13,
+      "repeated_trigram": 18,
+      "unchanged_opening": 160,
+      "line_pct": 0.0,
+      "trigram_pct": 19.6875,
+      "any_line_reuse": 0,
+      "smol": 5.806141422192256,
+      "pythia": 5.817993781963984
+    },
+    "river": {
+      "n": 160,
+      "counts": {
+        "n_words": 2666,
+        "n_first": 1913,
+        "dict_misses": 0,
+        "opening_changed": 0,
+        "lines": 430,
+        "matches": 178,
+        "unseen": 0,
+        "novel": 0,
+        "known_tri": 1053,
+        "trigrams": 1593
+      },
+      "mean_words": 16.6625,
+      "empty": 0,
+      "short": 5,
+      "dict_miss_pct": 0.0,
+      "any_dict_miss": 0,
+      "repeated_trigram": 12,
+      "unchanged_opening": 160,
+      "line_pct": 41.395348837209305,
+      "trigram_pct": 66.10169491525424,
+      "any_line_reuse": 110,
+      "smol": 5.193843388123946,
+      "pythia": 5.234751451340589
+    },
+    "river_book": {
+      "n": 160,
+      "counts": {
+        "n_words": 3303,
+        "n_first": 1920,
+        "dict_misses": 0,
+        "opening_changed": 0,
+        "lines": 480,
+        "matches": 1,
+        "unseen": 0,
+        "novel": 0,
+        "known_tri": 160,
+        "trigrams": 1600
+      },
+      "mean_words": 20.64375,
+      "empty": 0,
+      "short": 0,
+      "dict_miss_pct": 0.0,
+      "any_dict_miss": 0,
+      "repeated_trigram": 3,
+      "unchanged_opening": 160,
+      "line_pct": 0.20833333333333334,
+      "trigram_pct": 10.0,
+      "any_line_reuse": 1,
+      "smol": 5.990990936756134,
+      "pythia": 6.08832049369812
+    }
+  },
+  "smol": {
+    "poet_minus_river": {
+      "mean": 1.188112224376563,
+      "lo": 0.9994503548967117,
+      "hi": 1.386965002605409,
+      "positive": 20,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 139
+    },
+    "poet_minus_river_book": {
+      "mean": 0.39096467574437455,
+      "lo": 0.23959392048915232,
+      "hi": 0.5494384698768455,
+      "positive": 16,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 107
+    },
+    "poet_minus_poet_last050_space": {
+      "mean": 0.5758141903082531,
+      "lo": 0.4043182571530342,
+      "hi": 0.7375907767812411,
+      "positive": 18,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 114
+    },
+    "poet_last050_space_minus_river": {
+      "mean": 0.61229803406831,
+      "lo": 0.4003956247550068,
+      "hi": 0.8227990902544873,
+      "positive": 18,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 117
+    },
+    "poet_last050_space_minus_river_book": {
+      "mean": -0.18484951456387838,
+      "lo": -0.3626203689475855,
+      "hi": -0.008435591558615394,
+      "positive": 7,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 73
+    }
+  },
+  "pythia": {
+    "poet_minus_river": {
+      "mean": 1.2554484483328732,
+      "lo": 1.0454134019062375,
+      "hi": 1.482710795501868,
+      "positive": 20,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 142
+    },
+    "poet_minus_river_book": {
+      "mean": 0.4018794059753418,
+      "lo": 0.2394608638683955,
+      "hi": 0.5783299684524538,
+      "positive": 18,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 105
+    },
+    "poet_minus_poet_last050_space": {
+      "mean": 0.6722061177094779,
+      "lo": 0.4752047477165859,
+      "hi": 0.8699445963402588,
+      "positive": 19,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 120
+    },
+    "poet_last050_space_minus_river": {
+      "mean": 0.5832423306233955,
+      "lo": 0.3671787517495228,
+      "hi": 0.809741300298409,
+      "positive": 19,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 111
+    },
+    "poet_last050_space_minus_river_book": {
+      "mean": -0.27032671173413586,
+      "lo": -0.4562474026282627,
+      "hi": -0.08107347418864568,
+      "positive": 5,
+      "n_openings": 20,
+      "pairs": 160,
+      "pairs_positive": 60
+    }
+  }
+}
