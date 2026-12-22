@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "seed": 878007874,
+    "A": "poet",
+    "B": "river"
+  },
+  {
+    "round": 2,
+    "seed": 692030401,
+    "A": "poet",
+    "B": "river"
+  },
+  {
+    "round": 3,
+    "seed": 728317647,
+    "A": "river",
+    "B": "poet"
+  },
+  {
+    "round": 4,
+    "seed": 308668466,
+    "A": "river",
+    "B": "poet"
+  },
+  {
+    "round": 5,
+    "seed": 257866785,
+    "A": "river",
+    "B": "poet"
+  },
+  {
+    "round": 6,
+    "seed": 2020544569,
+    "A": "river",
+    "B": "poet"
+  },
+  {
+    "round": 7,
+    "seed": 1494851593,
+    "A": "poet",
+    "B": "river"
+  },
+  {
+    "round": 8,
+    "seed": 1819717773,
+    "A": "poet",
+    "B": "river"
+  },
+  {
+    "round": 9,
+    "seed": 1268150246,
+    "A": "poet",
+    "B": "river"
+  },
+  {
+    "round": 10,
+    "seed": 2067594673,
+    "A": "river",
+    "B": "poet"
+  }
+]

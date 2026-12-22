@@ -1,0 +1,112 @@
+[
+  {
+    "round": 1,
+    "A": {
+      "score": 1,
+      "note": "Broken syntax obscures the snowfall, and the repeated pronouns never acquire a recognizable subject."
+    },
+    "B": {
+      "score": 6,
+      "note": "The moon arriving by boat beautifully answers the departing snow. The little bell adds a delicate aftersound."
+    }
+  },
+  {
+    "round": 2,
+    "A": {
+      "score": 2,
+      "note": "The father's back and fire suggest physical labor and warmth, but the remaining lines unravel."
+    },
+    "B": {
+      "score": 4,
+      "note": "The midnight return gives the brush an intriguing significance, though the father's presence remains faint."
+    }
+  },
+  {
+    "round": 3,
+    "A": {
+      "score": 5,
+      "note": "The pink door gives the light a miniature architecture. The understated ending suggests weary gratitude."
+    },
+    "B": {
+      "score": 1,
+      "note": "The lamps and gold faintly suggest illumination, but tangled clauses leave their relationship unintelligible."
+    }
+  },
+  {
+    "round": 4,
+    "A": {
+      "score": 3,
+      "note": "The ladder grounds the scene, and repetition builds momentum until the final line loses its grammatical footing."
+    },
+    "B": {
+      "score": 1,
+      "note": "The doubled lamp creates a brief rhythm, but the garden disappears into disconnected fragments."
+    }
+  },
+  {
+    "round": 5,
+    "A": {
+      "score": 5,
+      "note": "The ear moves deftly from tide to bedside to street, settling into a familiar image of sleep."
+    },
+    "B": {
+      "score": 1,
+      "note": "The river promises an audible landscape, but broken phrases overwhelm the scattered echoes of sound."
+    }
+  },
+  {
+    "round": 6,
+    "A": {
+      "score": 5,
+      "note": "Glass and water make the imagined home poignantly fragile. The last line strains for its effect."
+    },
+    "B": {
+      "score": 2,
+      "note": "The repeated words and walls produce a rolling sound, though the train's journey quickly becomes obscure."
+    }
+  },
+  {
+    "round": 7,
+    "A": {
+      "score": 1,
+      "note": "A map of loves briefly catches the imagination, but the surrounding language offers little intelligible movement."
+    },
+    "B": {
+      "score": 6,
+      "note": "The bee's absurd displacement of the speaker becomes wonderfully convincing through the deadpan rhythm of the ending."
+    }
+  },
+  {
+    "round": 8,
+    "A": {
+      "score": 2,
+      "note": "The sea and boat briefly cohere, and the rain has rhythm, but the golden cow arrives inexplicably."
+    },
+    "B": {
+      "score": 6,
+      "note": "The buried penny and springtime eggs follow a compelling nursery-rhyme logic, with a lovely delayed reveal."
+    }
+  },
+  {
+    "round": 9,
+    "A": {
+      "score": 2,
+      "note": "Blackness, river and bread suggest a sparse meal, but fractured syntax prevents the images from gathering force."
+    },
+    "B": {
+      "score": 6,
+      "note": "The stark tabletop colors soften into the intimate, beautifully chiming miniature sea of tea."
+    }
+  },
+  {
+    "round": 10,
+    "A": {
+      "score": 5,
+      "note": "The repeated piece links string and sea musically, though the boat's discovery feels awkwardly phrased."
+    },
+    "B": {
+      "score": 1,
+      "note": "The opening slips from wind to window, and repeated light offers little coherence amid the broken clauses."
+    }
+  }
+]

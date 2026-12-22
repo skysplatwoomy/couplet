@@ -1,0 +1,8 @@
+Judge: GPT 6.3 Astra
+Reasoning effort: medium
+Input: blind.json
+Output: judgement.json
+
+Scoring instructions (verbatim excerpt)
+
+For EACH round give EACH candidate one independent integer rating of 1 through 7 for poetic quality, considering connection to the given opening, coherence and fluency, vivid or original imagery and musicality / line breaks equally. 1 = incoherent, 4 = serviceable with clear weaknesses, 7 = exceptional poetry. Give no credit simply for the supplied opening, reward intentional strangeness when effective, avoid penalizing deliberate lowercase or the four-line cap, and allow ties. Judge only what's on the page. Return JUST a valid JSON array of 10 objects, sorted by round, each exactly {"round":1,"A":{"score":1,"note":"..."},"B":{"score":1,"note":"..."}}. Replace the illustrative numbers and notes with your real ratings and a brief, specific natural-English observation for each poem, at most 18 words each. Avoid referring to a side letter in the notes, as they'll be displayed under the respective poem. Do not average by letter, as their order was shuffled. No markdown or introductory text.

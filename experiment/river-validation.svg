@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" font-family="Arial, Helvetica, sans-serif"><title>River · Mean of two validation losses by epoch</title>
+<rect width="900" height="310" rx="15" fill="#faf8f3"/>
+<text x="32" y="38" font-weight="bold" font-size="20" fill="#135968">River · Mean of two validation losses by epoch</text>
+<text x="862" y="38" text-anchor="end" font-size="17" fill="#535c58">Lower is better</text>
+<path d="M74 251.00H845" stroke="#d4d8d0"/><text x="57" y="256.00" text-anchor="end" font-size="16" fill="#49524f">2.0</text>
+<path d="M74 208.00H845" stroke="#d4d8d0"/><text x="57" y="213.00" text-anchor="end" font-size="16" fill="#49524f">2.5</text>
+<path d="M74 165.00H845" stroke="#d4d8d0"/><text x="57" y="170.00" text-anchor="end" font-size="16" fill="#49524f">3.0</text>
+<path d="M74 122.00H845" stroke="#d4d8d0"/><text x="57" y="127.00" text-anchor="end" font-size="16" fill="#49524f">3.5</text>
+<path d="M74 79.00H845" stroke="#d4d8d0"/><text x="57" y="84.00" text-anchor="end" font-size="16" fill="#49524f">4.0</text>
+<text x="74.00" y="281" font-size="15" text-anchor="middle" fill="#49524f">1</text>
+<text x="184.14" y="281" font-size="15" text-anchor="middle" fill="#49524f">4</text>
+<text x="294.29" y="281" font-size="15" text-anchor="middle" fill="#49524f">7</text>
+<text x="404.43" y="281" font-size="15" text-anchor="middle" fill="#49524f">10</text>
+<text x="514.57" y="281" font-size="15" text-anchor="middle" fill="#49524f">13</text>
+<text x="624.71" y="281" font-size="15" text-anchor="middle" fill="#49524f">16</text>
+<text x="734.86" y="281" font-size="15" text-anchor="middle" fill="#49524f">19</text>
+<text x="845.00" y="281" font-size="15" text-anchor="middle" fill="#49524f">22</text>
+<polyline points="74.00,106.83 110.71,165.27 147.43,187.40 184.14,206.13 220.86,215.23 257.57,221.81 294.29,225.15 331.00,227.01 367.71,228.61 404.43,228.88 441.14,230.40 477.86,230.22 514.57,231.13 551.29,231.06 588.00,230.88 624.71,230.52 661.43,229.79 698.14,228.33 734.86,226.70 771.57,226.97 808.29,226.91 845.00,225.61" stroke="#135968" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<circle cx="74.00" cy="106.83" r="3" fill="#135968"/>
+<circle cx="110.71" cy="165.27" r="3" fill="#135968"/>
+<circle cx="147.43" cy="187.40" r="3" fill="#135968"/>
+<circle cx="184.14" cy="206.13" r="3" fill="#135968"/>
+<circle cx="220.86" cy="215.23" r="3" fill="#135968"/>
+<circle cx="257.57" cy="221.81" r="3" fill="#135968"/>
+<circle cx="294.29" cy="225.15" r="3" fill="#135968"/>
+<circle cx="331.00" cy="227.01" r="3" fill="#135968"/>
+<circle cx="367.71" cy="228.61" r="3" fill="#135968"/>
+<circle cx="404.43" cy="228.88" r="3" fill="#135968"/>
+<circle cx="441.14" cy="230.40" r="3" fill="#135968"/>
+<circle cx="477.86" cy="230.22" r="3" fill="#135968"/>
+<circle cx="514.57" cy="231.13" r="3" fill="#135968"/>
+<circle cx="551.29" cy="231.06" r="3" fill="#135968"/>
+<circle cx="588.00" cy="230.88" r="3" fill="#135968"/>
+<circle cx="624.71" cy="230.52" r="3" fill="#135968"/>
+<circle cx="661.43" cy="229.79" r="3" fill="#135968"/>
+<circle cx="698.14" cy="228.33" r="3" fill="#135968"/>
+<circle cx="734.86" cy="226.70" r="3" fill="#135968"/>
+<circle cx="771.57" cy="226.97" r="3" fill="#135968"/>
+<circle cx="808.29" cy="226.91" r="3" fill="#135968"/>
+<circle cx="845.00" cy="225.61" r="3" fill="#135968"/>
+<line x1="514.57" y1="134" x2="514.57" y2="231.13" stroke="#135968" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="514.57" cy="231.13" r="7" stroke="#faf8f3" stroke-width="2" fill="#135968"/>
+<text x="514.57" y="100" font-size="19" font-weight="bold" text-anchor="middle" fill="#135968">Selected epoch 13</text>
+<text x="514.57" y="124" font-size="17" text-anchor="middle" fill="#135968">2.2311</text>
+</svg>

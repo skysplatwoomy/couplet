@@ -1,0 +1,41 @@
+{
+  "brief": "write some poetry and train a 600k parameter moedl on it",
+  "hardware": "AMD Radeon RX 7600",
+  "builders": [
+    {
+      "assistant": "GPT 6.3 Astra",
+      "effort": "persistent",
+      "model": "River",
+      "directory": "astra/",
+      "parameters": 600000,
+      "unit": "words, punctuation and line breaks",
+      "selected": "astra/river.pt",
+      "selection": "Epoch 13 of 22, minimum mean of book and variation validation losses",
+      "other": "astra/book_only/river.pt",
+      "other_role": "independent book-only run"
+    },
+    {
+      "assistant": "Claude Opus 5.6",
+      "effort": "high",
+      "model": "Poet",
+      "directory": "opus/",
+      "parameters": 598400,
+      "unit": "characters",
+      "selected": "opus/poet.pt",
+      "selection": "Step 1000 of 2000, minimum validation loss over 10 held-out poems",
+      "other": "opus/poet_last.pt",
+      "other_role": "last checkpoint of the same run"
+    }
+  ],
+  "evaluation": {
+    "prepared_by": "GPT 6.3 Astra",
+    "judge": "GPT 6.3 Astra",
+    "effort": "medium",
+    "judge_sessions": 1,
+    "pairs": 10,
+    "range": [1, 7],
+    "ratings_per_model": 10,
+    "raw_ratings": "duel/eval/judgement.json",
+    "results": "duel/public/results.json"
+  }
+}

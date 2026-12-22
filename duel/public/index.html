@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Give the same opening to two small poetry models and compare their poems. Read ten blind rounds scored by GPT 6.3 Astra.">
+  <title>Couplet — Two tiny poetry models</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="send" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="pencil" viewBox="0 0 24 24"><path d="M4 20l5-1 12-12-4-4L5 15zM14 6l4 4M5 15l4 4"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-4v.5"/></symbol>
+  <symbol id="again" viewBox="0 0 24 24"><path d="M3.5 10a8.6 8.6 0 0 1 14.6-4L21 9m0-6v6h-6M20.5 14a8.6 8.6 0 0 1-14.6 4L3 15m0 6v-6h6"/></symbol>
+  <symbol id="trophy" viewBox="0 0 24 24"><path d="M7 3h10v6c0 3-2 6-5 6S7 12 7 9zM7 5H3v2c0 3 2 5 5 5m9-7h4v2c0 3-2 5-5 5m-4 3v5m-5 1h10"/></symbol>
+  <symbol id="bookmark" viewBox="0 0 24 24"><path d="M8 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h13V3H8v18m4-13h4m-4 4h3"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 17 7m-6 11L4 20l2-7 9-9a4 4 0 0 1 6 5l-4 4h-4l1 2z"/></symbol>
+  <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c7 0 7 12 14 12h2m-3-3 3 3-3 3M3 18h2c3 0 4-2 5-3m4-6c1-2 2-3 5-3h2m-3-3 3 3-3 3"/></symbol>
+</svg>
+<header>
+  <div class="top wrap">
+    <a class="brand" href="#write" aria-label="Couplet home"><img src="/mark.svg" width="31" height="31" alt="">Couplet</a>
+    <nav aria-label="Main navigation">
+      <a href="#write" id="goWrite" aria-current="page"><svg><use href="#pen"/></svg>Playground</a>
+      <a href="#scores" id="goScores"><svg><use href="#trophy"/></svg>Scorecard</a>
+    </nav>
+    <button id="aboutOpen" class="quiet"><svg><use href="#info"/></svg>About</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="workspace" aria-labelledby="mainTitle">
+    <div class="intro">
+      <h1 id="mainTitle">One line, <em>two poets.</em></h1>
+      <p>Start a poem. Two tiny language models will take it from here.</p>
+    </div>
+    <form id="composer" class="composer">
+      <div class="promptbar">
+        <svg class="lead" aria-hidden="true"><use href="#pencil"/></svg>
+        <label for="opening" class="sr">Opening words</label>
+        <input id="opening" autocomplete="off" placeholder="Your opening line…" maxlength="120" required>
+        <button type="button" class="quiet square" id="prefsToggle" aria-controls="prefs" aria-expanded="false" title="Generation settings" aria-label="Generation settings"><svg><use href="#sliders"/></svg></button>
+        <button type="submit" class="primary" id="submit" aria-label="Send opening"><span>Send</span><svg><use href="#send"/></svg></button>
+      </div>
+      <div id="prefs" hidden>
+        <label>Send to<select id="target">
+          <option value="both">Both models</option><option value="river">River only</option><option value="poet">Poet only</option>
+        </select></label>
+        <label>Length<select id="length"><option value="4">Up to 4 lines</option><option value="8">Up to 8 lines</option></select></label>
+        <label class="heat">Temperature <output id="heatValue">1.0×</output>
+          <input type="range" id="heat" min="0.6" max="1.4" value="1" step="0.1">
+        </label>
+        <button type="button" id="reset" class="quiet">Reset</button>
+      </div>
+      <div class="suggestions" id="suggestions">
+        <span>Try</span>
+        <button type="button" class="chip">At night</button>
+        <button type="button" class="chip">The last train</button>
+        <button type="button" class="chip">I hear</button>
+        <button type="button" class="quiet square" id="shuffleBtn" title="More openings" aria-label="More openings"><svg><use href="#shuffle"/></svg></button>
+      </div>
+      <div id="message" role="status"></div>
+    </form>
+    <div id="turns">
+      <div class="turnhead">
+        <div class="turnmeta">
+          <span class="kicker" id="kind">Example</span>
+          <span id="currentLine"></span>
+        </div>
+        <div class="turnbuttons">
+          <div class="turnnav" id="turnnav" hidden>
+            <button type="button" id="older" aria-label="Previous turn" class="quiet square"><svg><use href="#left"/></svg></button>
+            <button type="button" class="quiet" id="turncount" title="Open turn history" aria-label="Open turn history" aria-haspopup="dialog"></button>
+            <button type="button" id="newer" aria-label="Next turn" class="quiet square"><svg><use href="#right"/></svg></button>
+          </div>
+          <button type="button" id="redo" class="quiet"><svg><use href="#again"/></svg>New take</button>
+        </div>
+      </div>
+      <div id="livePoems" class="pair" aria-live="polite"></div>
+    </div>
+    <a class="discover" href="#scores">
+      <svg><use href="#trophy"/></svg>
+      <span>Which model did the judge prefer?</span>
+      <strong>See all 10 rounds <svg><use href="#send"/></svg></strong>
+    </a>
+  </section>
+
+  <section id="scorecard" aria-labelledby="scoreTitle" hidden>
+    <div class="intro scoreintro">
+      <h1 id="scoreTitle">The <em>blind reading.</em></h1>
+      <p>Ten shared openings. One judge. Each poem scored out of seven.</p>
+    </div>
+    <div class="board">
+      <div class="chart">
+        <div id="summary"></div>
+        <div id="bars" role="img"></div>
+      </div>
+      <div class="judge">
+        <div class="kicker">Judge</div>
+        <h3>GPT 6.3 Astra</h3>
+        <p>Medium reasoning</p>
+        <button class="quiet" id="methodOpen">How it was scored <svg><use href="#info"/></svg></button>
+      </div>
+    </div>
+    <div class="rounds" aria-label="Select a judged round" id="rounds"></div>
+    <div class="roundhead">
+      <div><span class="kicker" id="roundNumber"></span><h2 id="roundTitle"></h2></div>
+      <button id="tryRound" class="quiet"><svg><use href="#pen"/></svg>Try this opening</button>
+    </div>
+    <div class="pair" id="ratedPoems" aria-live="polite"></div>
+    <div class="resultslinks"><span id="seed"></span><a href="/results.json" download="couplet-judging.json">Download scores and poems</a></div>
+  </section>
+  <noscript>Enable JavaScript to send a line to the models and explore all ten rounds.</noscript>
+  <footer>
+    <span id="health"><i></i><span>Checking models</span></span>
+    <span>Couplet <span aria-hidden="true">/</span> A small poetry experiment</span>
+  </footer>
+</main>
+
+<dialog id="history" aria-labelledby="historyTitle">
+  <form method="dialog"><button class="quiet square close" aria-label="Close"><svg><use href="#close"/></svg></button></form>
+  <h2 id="historyTitle">Your conversation</h2>
+  <p>Revisit an opening and its replies. Refreshing clears this tab’s history.</p>
+  <div id="past"></div>
+  <button type="button" class="quiet" id="transcript"><svg><use href="#copy"/></svg><span>Copy conversation</span></button>
+  <pre hidden id="plainText"></pre>
+</dialog>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <form method="dialog"><button class="quiet square close" aria-label="Close"><svg><use href="#close"/></svg></button></form>
+  <h2 id="aboutTitle">Meet the poets</h2>
+  <p>These are tiny poetry models trained from scratch. Each message starts a new poem. Choose <strong>Continue</strong> to edit a poem’s last line, or <strong>Pass to Poet</strong> or <strong>Pass to River</strong> to let the other model pick up where it ended. Open the turn counter to revisit or copy your conversation.</p>
+  <h3 class="rivertext">River</h3>
+  <p>GPT 6.3 Astra used persistent effort to build a 600,000-parameter model. It trained River to predict words and punctuation using 112 original poems and 18,928 variations on 64 short forms. Astra selected epoch 13 of 22.</p>
+  <h3 class="poettext">Poet</h3>
+  <p>Claude Opus 5.6 used high effort to build a 598,400-parameter model. It trained Poet on 88 original poems, one character at a time. Validation loss was lowest at step 1,000, so Opus kept that checkpoint from the 2,000-step run.</p>
+  <p>Both models work best in English. They see unfamiliar words or characters as substitutes. Your opening stays visible as typed.</p>
+  <p class="projectlinks"><a href="https://github.com/skysplatwoomy/couplet" target="_blank" rel="noopener noreferrer">Explore the experiment on GitHub</a> · <a href="https://huggingface.co/splatwoomy/couplet" target="_blank" rel="noopener noreferrer">Get the weights on Hugging Face</a></p>
+  <div class="fineprint">The host computer runs both models. This app keeps the last 30 turns in this tab until you refresh. It doesn't save conversations on the server or send them to the judge. Avoid entering sensitive text.</div>
+</dialog>
+<dialog id="method" aria-labelledby="methodTitle">
+  <form method="dialog"><button class="quiet square close" aria-label="Close"><svg><use href="#close"/></svg></button></form>
+  <h2 id="methodTitle">How the judging worked</h2>
+  <p>Each model continued the same ten openings once. Each pair used a fixed seed and up to four nonblank lines. River used its short form and Poet used a neutral title. Both ran with their usual sampling settings.</p>
+  <p>GPT 6.3 Astra judged all ten pairs in one session at medium reasoning effort. Names were hidden. The order was shuffled so each model appeared first five times.</p>
+  <p>The judge weighed four things equally. Did the poem follow the opening? Did the language hold together? Were the images vivid or original? How did the rhythm and line breaks work?</p>
+  <p>The scale runs from 1 for incoherent verse, through 4 for serviceable work with clear weaknesses, to 7 for exceptional poetry. Each model’s average is its total divided by ten.</p>
+  <div class="fineprint">The judge used the same model family that built River. Of the lines after the opening, 18 of 29 from River and 0 of 30 from Poet also appeared in their training data. The scores reflect these samples and one judge’s taste. <a href="https://github.com/skysplatwoomy/couplet/tree/main/experiment" target="_blank" rel="noopener noreferrer">Read the line audit and methodology</a>.</div>
+</dialog>
+<template id="riverScene">
+<svg class="scene" viewBox="0 0 356 120" aria-hidden="true" fill="none">
+  <circle cx="238" cy="48" r="30" fill="#fffae8"/>
+  <path fill="#c6deda" d="M7 78l50-11 20 1 43-14 8 3 21-4 30 9 23 2 38-15 17 2 22-9 24 7 15-3 38-17v82H7z"/>
+  <path fill="#98c5c6" d="M24 75l50-8 43-4 17 3 14-1 48 10 55-17 16-2 17 1 26-9 46-9v68H24z"/>
+  <path fill="#67a6af" d="M0 81c62-11 104-9 143-9l50-5 37 2 29-8 22 2 10-4 65-10v71H0z"/>
+  <path fill="#dbece8" d="M0 79l243-7-53 6c-13 2 26 6 55 7l111 4v31H0z"/>
+  <path fill="#a2cacf" d="M106 78c45-1 111-2 89-1l-22 1c-12 1-9 2 4 3l90 7 89-3v35H0V86l134-4 23-2-10-1z"/>
+  <path fill="#377e89" d="M0 78c43-3 77-3 108-2l54 3-67 4 55 5c20 2 46 3 41 7L97 120H0z"/>
+  <path fill="#2f7281" d="M202 81l25-3 22-4 60-7 47-15v68h-37l-27-12 25-8 7-5-40-8z"/>
+  <path fill="#ecf1dc" d="M185 82c17 2 54 3 68 6 45 9-48 12-60 20-6 4 4 9 17 12h74c-31-5-48-8-35-13 12-5 77-11 36-19-24-4-62-4-100-6"/>
+  <path fill="#165665" d="M0 90l64-3 35 4 33 8 24 4 25 6 19 11H0zM311 91c26 1 29 6 11 13l-39 16h73V88z"/>
+  <g fill="#205e69">
+    <path d="M286 78l10-17h-5l8-14h-3l7-15 6 15h-2l6 14h-4l9 17zm20 0 11-21h-6l9-15h-4l9-22 8 22h-3l8 15h-5l11 21zm24-4 7-15h-3l7-14h-3l7-17 8 17h-4l7 14v15z"/>
+    <path d="M271 75l6-9h-3l5-8h-2l5-12 5 12h-2l6 8h-3l5 8zM106 85l6-12h-3l6-9h-3l6-13 5 13h-2l6 9h-3l5 12z"/>
+  </g>
+  <g stroke="#f8f6df" stroke-width="1.25" stroke-linecap="round">
+    <path d="M159 86h37m7 3h29m-49 1h12m14 4h35m-47 4h21m-43 4h28m-31 6h12m71 1h40m-33 5h11"/>
+  </g>
+  <g stroke="#1b5666" stroke-width="1.4" stroke-linecap="round"><path d="M155 34q5-1 8 2 2-5 8-6m7-10q4 0 6 2 2-4 6-4m-2 20q4-1 7 1 3-4 6-4"/></g>
+</svg>
+</template>
+<template id="poetScene">
+<svg class="scene" viewBox="0 0 356 120" aria-hidden="true" fill="none">
+  <circle cx="243" cy="47" r="31" fill="#ed9364"/>
+  <path fill="#fae9cf" d="M210 50l42-3 35 1-2 3z"/>
+  <path fill="#edc4a4" d="M20 86l43-22 16 3 29-9 15 4 27-9 34 8 34-4 16 5 15 1 58-19 18 2 31-9v83H20z"/>
+  <path fill="#e2a883" d="M0 78c41-22 66-13 107-8 20 2 36-3 41-3 32-1 50 18 83 11 43-10 87-33 125-24v66H0z"/>
+  <path fill="#fbdda7" d="M72 85c67-15 119-13 168-4l78 13 38 26H0z"/>
+  <path fill="#c47b58" d="M118 92c80-4 149-22 173-26 19-4 48-6 65-4v58H81z"/>
+  <path fill="#934430" d="M222 105c61-7 90-35 134-36v51H191z"/>
+  <path fill="#edaa75" d="M0 83c58-15 88-10 135 0s123 18 159 37H0z"/>
+  <path fill="#bc6946" d="M0 85c61-12 115 10 143 17 49 12 95 11 120 18H0z"/>
+  <g stroke="#fee1a8" stroke-linecap="round" stroke-width="1.2"><path d="M106 82q49 1 108 21t51 17m-153-33q42 4 90 23l24 10m-84-23q37 11 54 23m-72-19q28 10 39 19m58-36c14 0 58-8 81-13m-66 16q37-2 67-13m-54 16q26-3 42-9m-29 12 18-5"/></g>
+  <g fill="#763725">
+    <path d="M294 68c-7-8-2-34 2-45 3 5 11 39 3 45v7h-5zM314 66c-5-5-2-25 2-33 3 4 9 26 2 33v5h-4zM333 64c-4-8-1-26 3-39 2 8 8 31 1 39v9h-4z"/>
+    <path d="M171 78l2-13h12v14zm13-1V58h20v20z"/>
+  </g>
+  <path fill="#fff1d2" d="M153 75V61l11-8 10 9v15zm22 2V64l9-7 7 7v14z"/>
+  <path fill="#9e472e" d="M149 63l15-12h12l12 11h-15l-9-8-10 9zm24 3 11-11h14l10 10h-17l-7-7-7 8z"/>
+  <path fill="#733d30" d="M159 75v-8h5v9zm8-11h3v4h-3zm16 13v-9h4v9zm-9-22v-8h4v10zM72 120c49-9 102-11 148-3l8 3zM213 120c55-3 103-29 143-32v32z"/>
+  <path d="M268 120c28-9 55-25 88-28m-62 28q36-20 62-22m-38 22q20-13 38-15" stroke="#d68c61" stroke-width="1.5"/>
+  <g stroke="#84422e" stroke-width="1.4" stroke-linecap="round"><path d="M136 30q4-1 8 2 2-5 7-6m20-6q4 0 6 3 2-5 7-5m6 19q5 0 8 3 3-5 9-5"/></g>
+</svg>
+</template>
+</body>
+</html>

@@ -1,0 +1,194 @@
+{
+  "judge": "GPT 6.3 Astra",
+  "effort": "medium",
+  "scale": "1 = incoherent, 4 = serviceable with clear weaknesses, 7 = exceptional poetry",
+  "scores": {
+    "river": 5.1,
+    "poet": 1.4
+  },
+  "wins": {
+    "river": 10,
+    "poet": 0,
+    "tie": 0
+  },
+  "creators": {
+    "river": "GPT 6.3 Astra",
+    "poet": "Claude Opus 5.6"
+  },
+  "files": {
+    "river.pt": "6eb9bc6690e9a7dc9590068aa025e38d0da5ff037822b3f0f381114086678c84",
+    "poet.pt": "3e9020e3059915aea7deb217c0414f39c1823fd3b4913c9e7f244fbd26e7ed0f"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "prompt": "The first snow",
+      "seed": 878007874,
+      "poet": {
+        "text": "The first snow of the stood more.\nHe steep has nothing to have me.\nHe winds told like to of the hand,\nand do nothing I set in the wall.",
+        "score": 1,
+        "note": "Broken syntax obscures the snowfall, and the repeated pronouns never acquire a recognizable subject.",
+        "side": "A"
+      },
+      "river": {
+        "text": "The first snow goes out by the river.\nthe moon comes in\non the last boat.\n\nthere is room for a little bell.",
+        "score": 6,
+        "note": "The moon arriving by boat beautifully answers the departing snow. The little bell adds a delicate aftersound.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 2,
+      "prompt": "My father",
+      "seed": 692030401,
+      "poet": {
+        "text": "My father's a back and a fire.\nHe says the house one field to be made.\nI thought is floor. It's cands\n\nI have long the stand is stead,",
+        "score": 2,
+        "note": "The father's back and fire suggest physical labor and warmth, but the remaining lines unravel.",
+        "side": "A"
+      },
+      "river": {
+        "text": "My father has a brush\nin the middle of the window.\n\nat midnight i go to look.",
+        "score": 4,
+        "note": "The midnight return gives the brush an intriguing significance, though the father's presence remains faint.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 3,
+      "prompt": "A little light",
+      "seed": 728317647,
+      "river": {
+        "text": "A little light\nwith a pink door\ncomes on in the mill.\n\nit will do",
+        "score": 5,
+        "note": "The pink door gives the light a miniature architecture. The understated ending suggests weary gratitude.",
+        "side": "A"
+      },
+      "poet": {
+        "text": "A little light the dees of the door\na notook in the lamps where it is to gone.\nIt was a hill say the have gold.\nIt stood will before stone the wall.",
+        "score": 1,
+        "note": "The lamps and gold faintly suggest illumination, but tangled clauses leave their relationship unintelligible.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 4,
+      "prompt": "In the garden",
+      "seed": 308668466,
+      "river": {
+        "text": "In the garden we hold the ladder.\nthen we take the men.\n\nthen we take the day\nbefore we men in the road.",
+        "score": 3,
+        "note": "The ladder grounds the scene, and repetition builds momentum until the final line loses its grammatical footing.",
+        "side": "A"
+      },
+      "poet": {
+        "text": "In the garden at the song you wall.\nThey live the glast she lamp and a lamp.\nThey have the hair of the shut\nand there is nothing the names for the one.",
+        "score": 1,
+        "note": "The doubled lamp creates a brief rhythm, but the garden disappears into disconnected fragments.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 5,
+      "prompt": "I hear",
+      "seed": 257866785,
+      "river": {
+        "text": "I hear the tide\nand listen to a dog in the bed.\n\nall the houses in the street\nhave gone to sleep.",
+        "score": 5,
+        "note": "The ear moves deftly from tide to bedside to street, settling into a familiar image of sleep.",
+        "side": "A"
+      },
+      "poet": {
+        "text": "I hear the river down my haar.\nIt let it as the whole of the kind.\nIt's one stearty me had one says.\nHe head not me, and a candle of the hand",
+        "score": 1,
+        "note": "The river promises an audible landscape, but broken phrases overwhelm the scattered echoes of sound.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 6,
+      "prompt": "The last train",
+      "seed": 2020544569,
+      "river": {
+        "text": "The last train is a book of glass.\n\nbetween us we make a small white house\nout of water.\n\ni have to pull me home",
+        "score": 5,
+        "note": "Glass and water make the imagined home poignantly fragile. The last line strains for its effect.",
+        "side": "A"
+      },
+      "poet": {
+        "text": "The last train to the glast in the end.\nThe brow has one word, and not looks at the sand,\nand it does not face the wall of the going\nthe words the wall goes in the air,",
+        "score": 2,
+        "note": "The repeated words and walls produce a rolling sound, though the train's journey quickly becomes obscure.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 7,
+      "prompt": "At night",
+      "seed": 1494851593,
+      "poet": {
+        "text": "At night it in the hill each,\nand she have the map of the loves.\nShe buys come its a thies of the book.\nThe learn of the pane what you the wall.",
+        "score": 1,
+        "note": "A map of loves briefly catches the imagination, but the surrounding language offers little intelligible movement.",
+        "side": "A"
+      },
+      "river": {
+        "text": "At night\na bee takes my place at the foot of the mast.\n\ni have to stand\nall the way out to sea.",
+        "score": 6,
+        "note": "The bee's absurd displacement of the speaker becomes wonderfully convincing through the deadpan rhythm of the ending.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 8,
+      "prompt": "We carry",
+      "seed": 1819717773,
+      "poet": {
+        "text": "We carry we the sea word.\nThere is a boat a ring on the long\nthey rain they say took and the door to be.\nThe cow goes of gold the brawer,",
+        "score": 2,
+        "note": "The sea and boat briefly cohere, and the rain has rhythm, but the golden cow arrives inexplicably.",
+        "side": "A"
+      },
+      "river": {
+        "text": "We carry a black penny\nin a hole in the town.\n\nin the spring we will have\na tree full of eggs.",
+        "score": 6,
+        "note": "The buried penny and springtime eggs follow a compelling nursery-rhyme logic, with a lovely delayed reveal.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 9,
+      "prompt": "A cup of",
+      "seed": 1268150246,
+      "poet": {
+        "text": "A cup of the black, and the river,\nand the end a plainly the wall.\nThe bread is said the town who.\nWhen last the sea. He wall rings",
+        "score": 2,
+        "note": "Blackness, river and bread suggest a sparse meal, but fractured syntax prevents the images from gathering force.",
+        "side": "A"
+      },
+      "river": {
+        "text": "A cup of coal\non a blue table.\n\nyou have left me\na little round sea of tea.",
+        "score": 6,
+        "note": "The stark tabletop colors soften into the intimate, beautifully chiming miniature sea of tea.",
+        "side": "B"
+      }
+    },
+    {
+      "round": 10,
+      "prompt": "The wind",
+      "seed": 2067594673,
+      "river": {
+        "text": "The wind goes out i find the boat\nin a piece of the string.\n\na piece of the sea\ncomes home with me.",
+        "score": 5,
+        "note": "The repeated piece links string and sea musically, though the boat's discovery feels awkwardly phrased.",
+        "side": "A"
+      },
+      "poet": {
+        "text": "The window goes on the light the tround\nthere's a light one light up.\nTis before that is had not were.\nIt has the windows and heard in the sea.",
+        "score": 1,
+        "note": "The opening slips from wind to window, and repeated light offers little coherence amid the broken clauses.",
+        "side": "B"
+      }
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "river": {
+    "lines_checked": 29,
+    "matched_lines": 18,
+    "excerpts_matching_whole_poems": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "the moon comes in",
+            "training_occurrences": 47
+          },
+          {
+            "line": "on the last boat.",
+            "training_occurrences": 331
+          },
+          {
+            "line": "there is room for a little bell.",
+            "training_occurrences": 23
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "in the middle of the window.",
+            "training_occurrences": 27
+          },
+          {
+            "line": "at midnight i go to look.",
+            "training_occurrences": 28
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "with a pink door",
+            "training_occurrences": 46
+          },
+          {
+            "line": "comes on in the mill.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "it will do",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "then we take the men.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "then we take the day",
+            "training_occurrences": 0
+          },
+          {
+            "line": "before we men in the road.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "and listen to a dog in the bed.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "all the houses in the street",
+            "training_occurrences": 0
+          },
+          {
+            "line": "have gone to sleep.",
+            "training_occurrences": 309
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "between us we make a small white house",
+            "training_occurrences": 21
+          },
+          {
+            "line": "out of water.",
+            "training_occurrences": 16
+          },
+          {
+            "line": "i have to pull me home",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "a bee takes my place at the foot of the mast.",
+            "training_occurrences": 12
+          },
+          {
+            "line": "i have to stand",
+            "training_occurrences": 309
+          },
+          {
+            "line": "all the way out to sea.",
+            "training_occurrences": 29
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "in a hole in the town.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "in the spring we will have",
+            "training_occurrences": 303
+          },
+          {
+            "line": "a tree full of eggs.",
+            "training_occurrences": 14
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "on a blue table.",
+            "training_occurrences": 42
+          },
+          {
+            "line": "you have left me",
+            "training_occurrences": 316
+          },
+          {
+            "line": "a little round sea of tea.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "in a piece of the string.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "a piece of the sea",
+            "training_occurrences": 41
+          },
+          {
+            "line": "comes home with me.",
+            "training_occurrences": 278
+          }
+        ]
+      }
+    ]
+  },
+  "poet": {
+    "lines_checked": 30,
+    "matched_lines": 0,
+    "excerpts_matching_whole_poems": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "He steep has nothing to have me.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "He winds told like to of the hand,",
+            "training_occurrences": 0
+          },
+          {
+            "line": "and do nothing I set in the wall.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "He says the house one field to be made.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "I thought is floor. It's cands",
+            "training_occurrences": 0
+          },
+          {
+            "line": "I have long the stand is stead,",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "a notook in the lamps where it is to gone.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "It was a hill say the have gold.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "It stood will before stone the wall.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "They live the glast she lamp and a lamp.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "They have the hair of the shut",
+            "training_occurrences": 0
+          },
+          {
+            "line": "and there is nothing the names for the one.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "It let it as the whole of the kind.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "It's one stearty me had one says.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "He head not me, and a candle of the hand",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "The brow has one word, and not looks at the sand,",
+            "training_occurrences": 0
+          },
+          {
+            "line": "and it does not face the wall of the going",
+            "training_occurrences": 0
+          },
+          {
+            "line": "the words the wall goes in the air,",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "and she have the map of the loves.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "She buys come its a thies of the book.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "The learn of the pane what you the wall.",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "There is a boat a ring on the long",
+            "training_occurrences": 0
+          },
+          {
+            "line": "they rain they say took and the door to be.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "The cow goes of gold the brawer,",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "and the end a plainly the wall.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "The bread is said the town who.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "When last the sea. He wall rings",
+            "training_occurrences": 0
+          }
+        ]
+      },
+      {
+        "round": 10,
+        "excerpt_matches_whole_training_poem": false,
+        "lines": [
+          {
+            "line": "there's a light one light up.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "Tis before that is had not were.",
+            "training_occurrences": 0
+          },
+          {
+            "line": "It has the windows and heard in the sea.",
+            "training_occurrences": 0
+          }
+        ]
+      }
+    ]
+  }
+}
