@@ -1,0 +1,22 @@
+598,400 parameters | 88 train / 10 held-out poems | 36,205 train chars | vocab 60 | AMD Radeon Graphics
+step   100  train 2.848  held-out 2.160      6s *
+step   200  train 2.007  held-out 1.806     10s *
+step   300  train 1.767  held-out 1.661     15s *
+step   400  train 1.629  held-out 1.587     20s *
+step   500  train 1.532  held-out 1.537     25s *
+step   600  train 1.463  held-out 1.517     31s *
+step   700  train 1.408  held-out 1.505     37s *
+step   800  train 1.359  held-out 1.502     44s *
+step   900  train 1.322  held-out 1.507     51s
+step  1000  train 1.288  held-out 1.491     56s *
+step  1100  train 1.260  held-out 1.513     61s
+step  1200  train 1.234  held-out 1.504     66s
+step  1300  train 1.213  held-out 1.507     71s
+step  1400  train 1.194  held-out 1.515     76s
+step  1500  train 1.177  held-out 1.516     82s
+step  1600  train 1.167  held-out 1.522     87s
+step  1700  train 1.155  held-out 1.525     91s
+step  1800  train 1.149  held-out 1.521     96s
+step  1900  train 1.144  held-out 1.531    101s
+step  2000  train 1.140  held-out 1.531    106s
+best held-out loss 1.491
