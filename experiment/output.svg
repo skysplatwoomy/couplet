@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="385" viewBox="0 0 900 385" font-family="Arial, Helvetica, sans-serif"><title>Cumulative assistant output tokens</title>
+<rect width="900" height="385" rx="15" fill="#faf8f3"/>
+<text x="32" y="39" font-size="21" font-weight="bold" fill="#203936">Cumulative assistant output tokens</text>
+<text x="865" y="39" text-anchor="end" font-size="17" fill="#49524f">Time since prompt</text>
+<path d="M70 332H850" stroke="#d4d8d0"/><text x="57" y="337" text-anchor="end" font-size="16" fill="#49524f">0</text>
+<path d="M70 268H850" stroke="#d4d8d0"/><text x="57" y="273" text-anchor="end" font-size="16" fill="#49524f">20k</text>
+<path d="M70 204H850" stroke="#d4d8d0"/><text x="57" y="209" text-anchor="end" font-size="16" fill="#49524f">40k</text>
+<path d="M70 140H850" stroke="#d4d8d0"/><text x="57" y="145" text-anchor="end" font-size="16" fill="#49524f">60k</text>
+<path d="M70 76H850" stroke="#d4d8d0"/><text x="57" y="81" text-anchor="end" font-size="16" fill="#49524f">80k</text>
+<text x="70" y="361" text-anchor="middle" font-size="16" fill="#49524f">0m</text>
+<text x="167.5" y="361" text-anchor="middle" font-size="16" fill="#49524f">5m</text>
+<text x="265" y="361" text-anchor="middle" font-size="16" fill="#49524f">10m</text>
+<text x="362.5" y="361" text-anchor="middle" font-size="16" fill="#49524f">15m</text>
+<text x="460" y="361" text-anchor="middle" font-size="16" fill="#49524f">20m</text>
+<text x="557.5" y="361" text-anchor="middle" font-size="16" fill="#49524f">25m</text>
+<text x="655" y="361" text-anchor="middle" font-size="16" fill="#49524f">30m</text>
+<text x="752.5" y="361" text-anchor="middle" font-size="16" fill="#49524f">35m</text>
+<text x="850" y="361" text-anchor="middle" font-size="16" fill="#49524f">40m</text>
+<path d="M70 332 H72.95V331.13 H75.99V330.01 H79.48V329.34 H80.16V329.34 H82.71V328.37 H84.97V327.57 H87.33V326.98 H90.36V325.86 H91.63V325.69 H94.37V324.77 H96.48V324.04 H98.40V323.74 H100.02V323.20 H104.76V321.96 H128.47V316.43 H145.87V312.83 H149.55V311.82 H166.20V308.25 H182.92V304.63 H185.48V303.82 H206.02V299.47 H222.38V295.86 H224.35V295.17 H244.95V290.79 H262.67V286.42 H273.88V282.59 H280.76V280.52 H294.45V274.25 H307.89V268.21 H309.41V267.91 H313.69V266.63 H318.19V266.34 H330.25V262.01 H332.23V261.56 H335.44V261.06 H336.77V260.88 H342.30V258.91 H362.13V253.73 H370.37V250.22 H373.59V249.41 H376.43V249.09 H377.83V248.83 H384.87V246.88 H390.36V244.98 H393.81V244.32 H401.49V240.82 H403.02V240.54 H406.90V239.60 H443.74V229.21 H447.64V227.72 H472.07V220.67 H473.95V220.19 H480.92V217.06 H483.09V216.66 H486.00V215.58 H495.24V211.55 H498.05V210.79 H501.29V210.33 H502.71V210.08 H505.55V209.74 H507.35V209.44 H515.79V205.61 H517.61V205.27 H519.97V204.66 H522.89V204.36 H524.43V204.09 H526.14V203.71 H531.53V202.55 H539.93V199.49 H544.12V198.13 H545.65V197.92 H549.10V197.38 H550.66V197.07 H554.02V196.74 H555.63V196.52 H558.87V195.20 H562.01V194.44 H566.54V193.00 H569.99V192.36 H571.45V192.14 H576.92V189.74 H578.25V189.60 H581.07V189.29 H582.69V189.01 H587.21V187.18 H607.16V177.63 H609.27V177.05 H612.92V176.50 H618.75V174.76 H620.05V174.40 H621.32V174.27 H625.07V172.73 H627.64V171.95 H638.47V167.11 H639.80V166.97 H644.53V165.18 H651.25V163.47 H654.72V162.86 H656.21V162.46 H658.46V161.68 H661.69V160.56 H679.09V152.52 H681.24V151.79 H683.83V150.86 H694.33V147.11 H701.94V143.69 H703.36V143.54 H738.04V126.77 H739.48V126.61 H741.62V125.91 H745.35V125.72 H753.32V122.78 H756.05V122.13 H766.04V117.66 H767.47V117.47 H770.83V116.41 H778.30V113.34 H780.04V113.16 H797.97V104.86 H800.38V104.24 H803.06V103.56 H815.11V97.96 H816.59V97.79 H821.57V95.67 H825.58V94.20 H826.65V93.99 H829.69V93.23 H836.03V90.77 H837.37V90.65 H838.66V90.40 H842.14V89.09" fill="none" stroke="#135968" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M842.14 89.09V145" stroke="#135968" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="842.14" cy="89.09" r="6" fill="#135968" stroke="#faf8f3" stroke-width="2"/>
+<g text-anchor="end" fill="#135968" font-size="18"><text x="846" y="168" font-weight="bold">GPT 6.3 Astra</text><text x="846" y="192">75,909 in 39m 36s</text></g>
+<path d="M70 332 H71.16V330.88 H128.03V281.31 H129.79V279.02 H139.47V264.83 H148.66V263.47 H168.46V261.90 H178.90V258.60 H184.66V256.07 H202.18V254.65 H219.46V252.38 H245.03V251.50 H259.36V249.83 H266.19V243.99" fill="none" stroke="#953c22" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M266.19 243.99V202" stroke="#953c22" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="266.19" cy="243.99" r="6" fill="#953c22" stroke="#faf8f3" stroke-width="2"/>
+<g text-anchor="end" fill="#953c22" font-size="18"><text x="266" y="168" font-weight="bold">Claude Opus 5.6</text><text x="266" y="192">27,502 in 10m 04s</text></g>
+</svg>

@@ -10,6 +10,20 @@ Each assistant wrote its own poems, designed a small Transformer, trained it fro
 
 [What Astra built](astra/) · [What Opus built](opus/) · [Training decisions](experiment/decisions.md) · [Try the blind reading](experiment/blind.md) · [All scores](experiment/) · [Hugging Face weights](https://huggingface.co/splatwoomy/couplet)
 
+## From the prompt to the first completed answer
+
+| First build | GPT 6.3 Astra · River | Claude Opus 5.6 · Poet |
+| --- | ---: | ---: |
+| First visible update | 4.950 s | 2.795 s |
+| **Elapsed time** | **39m 36s** | **10m 04s** |
+| Full training loop for the judged model | 30.22 s | 106 s |
+| Assistant output tokens | 75,909 | 27,502 |
+| Input + output excluding cache reads | 257,438 | 84,598 |
+| Total including repeated cache reads | 12,396,183 | 835,625 |
+| Prompt, progress and final answer | [Read Astra’s trace](astra/trace.md) | [Read Opus’s trace](opus/trace.md) |
+
+Both clocks include writing the poems, setup, experiments and checks. Astra also built an offline reader and trained a second model. Each follow-up happened inside the original run. The [time and token breakdown](experiment/usage.md) separates cached input from new work and counts the predictions each tiny model trained on.
+
 ## What they did differently
 
 | Decision | GPT 6.3 Astra · persistent effort | Claude Opus 5.6 · high effort |
@@ -69,7 +83,7 @@ Open [the playground](http://127.0.0.1:8792/) to try a new line, pass one model�
 .venv/bin/python astra/verify.py --audit
 ```
 
-The first command reconstructs the text exports, checks all four checkpoints, replays all twenty samples and recomputes the scores. The second runs the additional River tests, including a 384-poem repetition audit. Different math libraries can cause sampling to diverge even with a fixed seed.
+The first command reconstructs the text exports, checks the timing and token counts, verifies all four checkpoints, replays all twenty samples and recomputes the scores. The second runs the additional River tests, including a 384-poem repetition audit. Different math libraries can cause sampling to diverge even with a fixed seed.
 
 ## Sharing and reuse
 

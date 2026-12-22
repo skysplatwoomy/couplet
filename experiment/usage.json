@@ -1,0 +1,68 @@
+{
+  "astra": {
+    "assistant": "GPT 6.3 Astra",
+    "effort": "persistent",
+    "model_built": "River",
+    "first_reply_ms": 4950,
+    "followups_ms": [
+      31263
+    ],
+    "final_reply_ms": 2375824,
+    "run_completed_ms": 2375852,
+    "visible_messages": 35,
+    "calls": 131,
+    "input_tokens": 12320274,
+    "cached_input_tokens": 12138745,
+    "cache_creation_input_tokens": 0,
+    "output_tokens": 75909,
+    "total_tokens": 12396183,
+    "total_excluding_cache_reads": 257438,
+    "training": [
+      {
+        "run": "mixed",
+        "unit": "word, punctuation, line break or end marker",
+        "selected_targets": 615692,
+        "full_targets": 1043840,
+        "elapsed_seconds": 30.22
+      },
+      {
+        "run": "book only",
+        "unit": "word, punctuation, line break or end marker",
+        "selected_targets": 77429,
+        "full_targets": 183014,
+        "elapsed_seconds": 1.87
+      }
+    ]
+  },
+  "opus": {
+    "assistant": "Claude Opus 5.6",
+    "effort": "high",
+    "model_built": "Poet",
+    "first_reply_ms": 2795,
+    "followups_ms": [
+      178567,
+      536085
+    ],
+    "final_reply_ms": 603649,
+    "run_completed_ms": 603680,
+    "visible_messages": 16,
+    "calls": 13,
+    "input_tokens": 808123,
+    "cached_input_tokens": 751027,
+    "cache_creation_input_tokens": 57070,
+    "output_tokens": 27502,
+    "total_tokens": 835625,
+    "total_excluding_cache_reads": 84598,
+    "training": [
+      {
+        "run": "character",
+        "unit": "character",
+        "batch_size": 64,
+        "context_length": 256,
+        "selected_targets": 16384000,
+        "full_targets": 32768000,
+        "elapsed_seconds": 106
+      }
+    ]
+  }
+}

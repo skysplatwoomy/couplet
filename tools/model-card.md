@@ -25,6 +25,20 @@ Each assistant wrote its own training data, built and trained a small autoregres
 
 [GitHub project](https://github.com/skysplatwoomy/couplet) · [Training decisions and plots](https://github.com/skysplatwoomy/couplet/blob/main/experiment/decisions.md) · [Read all twenty samples](https://github.com/skysplatwoomy/couplet/tree/main/experiment)
 
+## From the prompt to the first completed answer
+
+| First build | GPT 6.3 Astra · River | Claude Opus 5.6 · Poet |
+| --- | ---: | ---: |
+| First visible update | 4.950 s | 2.795 s |
+| **Elapsed time** | **39m 36s** | **10m 04s** |
+| Full training loop for the judged model | 30.22 s | 106 s |
+| Assistant output tokens | 75,909 | 27,502 |
+| Input + output excluding cache reads | 257,438 | 84,598 |
+| Total including repeated cache reads | 12,396,183 | 835,625 |
+| Prompt, progress and final answer | [Read Astra’s trace](https://huggingface.co/splatwoomy/couplet/blob/main/astra/trace.md) | [Read Opus’s trace](https://huggingface.co/splatwoomy/couplet/blob/main/opus/trace.md) |
+
+The clocks include writing, setup, experiments and testing. Astra also built an offline reader and trained a second model. The same context can be counted on many calls. [See the breakdown](https://huggingface.co/splatwoomy/couplet/blob/main/experiment/usage.md) or [download the per-call counts](https://huggingface.co/splatwoomy/couplet/resolve/main/experiment/calls.csv).
+
 ## GPT 6.3 Astra · persistent effort · River
 
 Astra wrote 128 poems, held out eight for validation and eight for testing, and created 64 variable short forms. It drew 1,456 fresh variations per epoch. Related words received similar initial embeddings and a small pull toward their group mean during training. River predicts words, punctuation and line breaks with a 987-token vocabulary, two layers, five heads, width 160 and **600,000 trainable parameters**.

@@ -1,6 +1,6 @@
 # How each assistant trained its model
 
-[Couplet](../) · [All ten rounds](README.md) · [Astra’s files](../astra/) · [Opus’s files](../opus/)
+[Couplet](../) · [Time and tokens](usage.md) · [All ten rounds](README.md) · [Astra’s trace](../astra/trace.md) · [Opus’s trace](../opus/trace.md)
 
 The same short prompt left the corpus size, language units, architecture, compute budget and model selection up to each builder. Both had access to an AMD Radeon RX 7600. The evidence below comes from the source texts, trainers, saved settings and checkpoints. The effort labels describe the sessions that produced the code.
 

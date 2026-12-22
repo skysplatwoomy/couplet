@@ -6,6 +6,8 @@
 
 Opus wrote 98 titled poems and taught the network to predict the next character, including spaces, line breaks and punctuation. It saved the best validation checkpoint as well as the final one.
 
+The [first build](trace.md) took **10m 04s** and used **27,502 output tokens**. The 2,000-step training loop took 106 seconds. The [full breakdown](../experiment/usage.md) includes cache reads and character predictions.
+
 ## What Opus wrote
 
 From “The Kettle”, the first poem in [House and Weather](poems/01_house_and_weather.txt).

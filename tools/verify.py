@@ -12,6 +12,7 @@ from opus.model import PoemLM
 from tools.checkpoints import ROOT, PATHS, load
 from tools.corpus import files, opus_rows
 from tools.rounds import render, blind_reading
+from tools.usage import verify_usage
 
 
 def read(path):
@@ -83,6 +84,7 @@ def main():
         assert path.read_bytes() == text.encode("utf-8"),path.name
     assert render() == (ROOT/"experiment/README.md").read_text(encoding="utf-8")
     assert blind_reading() == (ROOT/"experiment/blind.md").read_text(encoding="utf-8")
+    verify_usage()
     verify_astra()
     verify_opus()
     blind, key, judgement = (read(EVAL/f"{name}.json") for name in ("blind","key","judgement"))

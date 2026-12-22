@@ -6,6 +6,8 @@
 
 Astra wrote a book about a ferry crossing, designed a way to vary its language, and trained two models. The version called River in the comparison is the run with extra variations.
 
+The [first build](trace.md) took **39m 36s** and used **75,909 output tokens**. The mixed training loop took 30.22 seconds. The [full breakdown](../experiment/usage.md) includes cache reads, the book-only run and training targets.
+
 ## What Astra wrote
 
 From “Sounding”, the first poem in [The Weight of a River](tidebook.txt).

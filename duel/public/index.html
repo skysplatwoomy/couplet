@@ -142,8 +142,11 @@
   <p>These are tiny poetry models trained from scratch. Each message starts a new poem. Choose <strong>Continue</strong> to edit a poem’s last line, or <strong>Pass to Poet</strong> or <strong>Pass to River</strong> to let the other model pick up where it ended. Open the turn counter to revisit or copy your conversation.</p>
   <h3 class="rivertext">River</h3>
   <p>GPT 6.3 Astra used persistent effort to build a 600,000-parameter model. It trained River to predict words and punctuation using 112 original poems and 18,928 variations on 64 short forms. Astra selected epoch 13 of 22.</p>
+  <p class="projectlinks"><a href="https://github.com/skysplatwoomy/couplet/blob/main/astra/trace.md" target="_blank" rel="noopener noreferrer">Astra’s first build</a> · 39m 36s · 75,909 output tokens</p>
   <h3 class="poettext">Poet</h3>
   <p>Claude Opus 5.6 used high effort to build a 598,400-parameter model. It trained Poet on 88 original poems, one character at a time. Validation loss was lowest at step 1,000, so Opus kept that checkpoint from the 2,000-step run.</p>
+  <p class="projectlinks"><a href="https://github.com/skysplatwoomy/couplet/blob/main/opus/trace.md" target="_blank" rel="noopener noreferrer">Opus’s first build</a> · 10m 04s · 27,502 output tokens</p>
+  <p>These times cover the full build from prompt to answer. Training itself took 30.22 seconds for River’s main run and 106 seconds for Poet. <a href="https://github.com/skysplatwoomy/couplet/blob/main/experiment/usage.md" target="_blank" rel="noopener noreferrer">See time and token counts</a>.</p>
   <p>Both models work best in English. They see unfamiliar words or characters as substitutes. Your opening stays visible as typed.</p>
   <p class="projectlinks"><a href="https://github.com/skysplatwoomy/couplet" target="_blank" rel="noopener noreferrer">Explore the experiment on GitHub</a> · <a href="https://huggingface.co/splatwoomy/couplet" target="_blank" rel="noopener noreferrer">Get the weights on Hugging Face</a></p>
   <div class="fineprint">The host computer runs both models. This app keeps the last 30 turns in this tab until you refresh. It doesn't save conversations on the server or send them to the judge. Avoid entering sensitive text.</div>

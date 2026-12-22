@@ -1,4 +1,5 @@
 """Rebuild the repository illustrations from the playground artwork and logs."""
+import csv
 import json
 from pathlib import Path
 import re
@@ -8,10 +9,52 @@ OUT = ROOT / "experiment"
 TEAL, RUST = "#135968", "#953c22"
 
 
+def svg(w, h, title, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
+            f'font-family="Arial, Helvetica, sans-serif"><title>{title}</title>\n{body}\n</svg>\n')
+
+
 def write(filename, w, h, title, body):
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
-           f'font-family="Arial, Helvetica, sans-serif"><title>{title}</title>\n{body}\n</svg>\n')
-    (OUT/filename).write_text(svg,encoding="utf-8")
+    (OUT/filename).write_text(svg(w, h, title, body), encoding="utf-8")
+
+
+def output_chart():
+    """Accumulate each call's output only when the count was recorded."""
+    with (OUT/"calls.csv").open(newline="", encoding="utf-8") as file:
+        rows = list(csv.DictReader(file))
+    summary = json.loads((OUT/"usage.json").read_text(encoding="utf-8"))
+    title = "Cumulative assistant output tokens"
+    parts = ['<rect width="900" height="385" rx="15" fill="#faf8f3"/>',
+             f'<text x="32" y="39" font-size="21" font-weight="bold" fill="#203936">{title}</text>',
+             '<text x="865" y="39" text-anchor="end" font-size="17" fill="#49524f">Time since prompt</text>']
+    for k in range(0, 81, 20):
+        y = 332 - k*3.2
+        parts.append(f'<path d="M70 {y:g}H850" stroke="#d4d8d0"/>'
+                     f'<text x="57" y="{y+5:g}" text-anchor="end" font-size="16" fill="#49524f">{str(k)+"k" if k else "0"}</text>')
+    for minute in range(0, 41, 5):
+        x = 70 + minute*19.5
+        parts.append(f'<text x="{x:g}" y="361" text-anchor="middle" font-size="16" fill="#49524f">{minute}m</text>')
+    for key, ink in (("astra", TEAL), ("opus", RUST)):
+        total, path = 0, ["M70 332"]
+        for r in rows:
+            if r["builder"] != key:
+                continue
+            total += int(r["output_tokens"])
+            x = 70 + int(r["recorded_ms"])*19.5/60000
+            y = 332 - total*0.0032
+            path.append(f"H{x:.2f}V{y:.2f}")
+        model = summary[key]["assistant"]
+        seconds = round(summary[key]["run_completed_ms"]/1000)
+        when = f"{seconds//60}m {seconds%60:02d}s"
+        label_x, label_y = (846, 168) if key == "astra" else (266, 168)
+        line_end = 145 if key == "astra" else 202
+        parts.extend([f'<path d="{" ".join(path)}" fill="none" stroke="{ink}" stroke-width="3.3" stroke-linejoin="round"/>',
+                      f'<path d="M{x:.2f} {y:.2f}V{line_end}" stroke="{ink}" stroke-width="1.5" stroke-dasharray="4 5"/>',
+                      f'<circle cx="{x:.2f}" cy="{y:.2f}" r="6" fill="{ink}" stroke="#faf8f3" stroke-width="2"/>',
+                      f'<g text-anchor="end" fill="{ink}" font-size="18">'
+                      f'<text x="{label_x}" y="{label_y}" font-weight="bold">{model}</text>'
+                      f'<text x="{label_x}" y="{label_y+24}">{total:,} in {when}</text></g>'])
+    return svg(900, 385, title, "\n".join(parts))
 
 
 def cover():
@@ -62,6 +105,7 @@ def chart(name,series,ticks,xticks,unit,ink,metric):
 
 if __name__ == "__main__":
     cover()
+    (OUT/"output.svg").write_text(output_chart(), encoding="utf-8")
     river = json.loads((ROOT/"astra/metrics.json").read_text())["history"]
     poet = json.loads((ROOT/"opus/poet_history.json").read_text())
     chart("River", [(r["epoch"],r["score"]) for r in river], [2,2.5,3,3.5,4],
