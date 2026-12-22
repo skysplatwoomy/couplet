@@ -40,7 +40,8 @@ def check_file(name):
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
     list(pool.map(check_file,[p.name for p in PUBLIC.iterdir()]))
 print("All public files and model health verified.")
-for name in ["/river.pt","/poet.pt","/private/poet.pt","/server.py","/.venv/","/eval/key.json"]:
+for name in ["/river.pt","/poet.pt","/private/poet.pt","/astra/river.pt","/opus/poet.pt",
+             "/astra/river.safetensors","/opus/poet.safetensors","/server.py","/.venv/","/eval/key.json"]:
     request(name,expect=404)
 print("Private paths unavailable.")
 scores=json.loads(request("/results.json"))

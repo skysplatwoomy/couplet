@@ -52,5 +52,37 @@ The builder that designed River also prepared the test, and the same model famil
     return "\n".join(parts)
 
 
+def blind_reading():
+    """Let people read the exact anonymous order before revealing the judge's notes."""
+    pairs = json.loads((ROOT/"duel/eval/blind.json").read_text())
+    report = json.loads((ROOT/"duel/public/results.json").read_text())
+    out = ["# Which poem would you choose?",
+           "Here are the same ten pairs the judge saw. Each pair begins with the same few words. "
+           "Read both poems, then open the disclosure below each pair to see the writers and ratings. "
+           "A and B change places across rounds.",
+           "If you want to score them yourself, give each poem 1 to 7 points. "
+           "Weigh how well it continues the opening, how the words hold together, the images, and the rhythm. "
+           "Allow ties. Keep the disclosures closed until the end for a blind reading.",
+           " · ".join(f"[{i}](#pair-{i})" for i in range(1,11))]
+    for pair,row in zip(pairs,report["rounds"],strict=True):
+        n = pair["round"]
+        out.extend([f"## Pair {n}", f'Opening words **“{pair["opening"]}”**'])
+        by_side = {row[m]["side"]:m for m in ("river","poet")}
+        for side in "AB":
+            assert pair[side] == row[by_side[side]]["text"]
+            out.extend([f"**{side}**",verse(pair[side])])
+        out.append(f"<details>\n<summary>Reveal pair {n} and the judge’s notes</summary>")
+        for side in "AB":
+            m = by_side[side]
+            author = report["creators"][m]
+            grade = row[m]
+            out.append(f'**{side} · {m.title()} by {author} · {grade["score"]}/7**\n\n{grade["note"]}')
+        out.append("</details>")
+    out.extend(["## After the reading",
+                "[All scores and the line audit](README.md) · [How the models were trained](decisions.md) · [Original anonymous input](../duel/eval/blind.json)"])
+    return "\n\n".join(out)+"\n"
+
+
 if __name__ == "__main__":
     (ROOT/"experiment/README.md").write_text(render(),encoding="utf-8")
+    (ROOT/"experiment/blind.md").write_text(blind_reading(),encoding="utf-8")

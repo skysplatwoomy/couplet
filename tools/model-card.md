@@ -41,6 +41,8 @@ Validation loss was lowest at step 1,000 of 2,000. It rose from 1.4912 to 1.5315
 
 [Poet weights](https://huggingface.co/splatwoomy/couplet/tree/main/opus) · [Original poems](https://huggingface.co/splatwoomy/couplet/tree/main/opus/poems) · [Training split](https://huggingface.co/splatwoomy/couplet/blob/main/opus/data/poems.jsonl) · [Trainer](https://huggingface.co/splatwoomy/couplet/blob/main/opus/train.py) · [Training history](https://huggingface.co/splatwoomy/couplet/blob/main/opus/poet_history.json)
 
+[Try the blind reading on GitHub](https://github.com/skysplatwoomy/couplet/blob/main/experiment/blind.md) before looking at the results. Each pair has a separate reveal.
+
 ## What the two models wrote
 
 The first pair used the opening **The first snow** and seed 878007874.

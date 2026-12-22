@@ -8,7 +8,7 @@ I gave **GPT 6.3 Astra** at **persistent effort** and **Claude Opus 5.6** at **h
 
 Each assistant wrote its own poems, designed a small Transformer, trained it from scratch and picked a checkpoint. The effort settings belong to the assistants. The two tiny models that came out of those sessions are **River** and **Poet**.
 
-[What Astra built](astra/) · [What Opus built](opus/) · [Training decisions](experiment/decisions.md) · [Read all ten rounds](experiment/) · [Hugging Face weights](https://huggingface.co/splatwoomy/couplet)
+[What Astra built](astra/) · [What Opus built](opus/) · [Training decisions](experiment/decisions.md) · [Try the blind reading](experiment/blind.md) · [All scores](experiment/) · [Hugging Face weights](https://huggingface.co/splatwoomy/couplet)
 
 ## What they did differently
 
@@ -25,6 +25,8 @@ Each assistant wrote its own poems, designed a small Transformer, trained it fro
 
 Astra built a way to make many related poems from a small vocabulary. Opus gave its network the harder job of learning spelling, words and sentences one character at a time. The [training notes](experiment/decisions.md) show how each approach shaped the text the model saw, with the original logs and checkpoint selection curves.
 
+**Want to be the judge?** [Read the ten anonymous pairs](experiment/blind.md) and reveal each result when you’re ready. No installation needed. The next section gives away the first pair.
+
 ## Read the first pair
 
 Both models were given **The first snow**. Here are the unedited samples from round one, including the supplied words.
@@ -33,7 +35,7 @@ Both models were given **The first snow**. Here are the unedited samples from ro
 | --- | --- |
 | **The first snow** goes out by the river.<br>the moon comes in<br>on the last boat.<br><br>there is room for a little bell. | **The first snow** of the stood more.<br>He steep has nothing to have me.<br>He winds told like to of the hand,<br>and do nothing I set in the wall. |
 
-A separate **GPT 6.3 Astra** session at **medium effort** rated ten anonymous pairs. It gave River **5.1/7** on average and Poet **1.4/7**. River received the higher score in all ten rounds. [Try the blind pairs yourself](duel/eval/blind.json) before opening [the scores and comments](experiment/).
+A separate **GPT 6.3 Astra** session at **medium effort** rated ten anonymous pairs. It gave River **5.1/7** on average and Poet **1.4/7**. River received the higher score in all ten rounds. [Read the original input](duel/eval/blind.json) or [inspect the scores and comments](experiment/).
 
 **A catch in that first poem** — the line “on the last boat.” occurs 331 times in River’s training data. Across all ten rounds, 18 of River’s 29 nonblank lines after the opening line already appeared in its training texts. For Poet the count was 0 of 30. [Inspect every match](experiment/line-overlap.json).
 
